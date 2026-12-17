@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Analytics | IntelliStock AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body data-page="analytics" data-title="Sales Analytics">
+<div id="pageContent">
+    <!-- Summary KPI Strip -->
+    <div class="row g-3 mb-4">
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="saas-card kpi-card">
+                <div>
+                    <div class="kpi-label">Total Revenue</div>
+                    <div id="analyticsRevenue" class="kpi-value">—</div>
+                </div>
+                <span class="kpi-icon kpi-icon-blue"><i class="bi bi-cash-stack"></i></span>
+            </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="saas-card kpi-card">
+                <div>
+                    <div class="kpi-label">Total Quantity Sold</div>
+                    <div id="analyticsQty" class="kpi-value">—</div>
+                </div>
+                <span class="kpi-icon kpi-icon-green"><i class="bi bi-bag-check"></i></span>
+            </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="saas-card kpi-card">
+                <div>
+                    <div class="kpi-label">Avg Daily Sales</div>
+                    <div id="analyticsAvgDaily" class="kpi-value">—</div>
+                </div>
+                <span class="kpi-icon kpi-icon-amber"><i class="bi bi-calendar-day"></i></span>
+            </div>
+        </div>
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="saas-card kpi-card">
+                <div>
+                    <div class="kpi-label">Total Products</div>
+                    <div id="analyticsProducts" class="kpi-value">—</div>
+                </div>
+                <span class="kpi-icon kpi-icon-purple"><i class="bi bi-tags"></i></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trend & Category Charts -->
+    <div class="row g-3 mb-4">
+        <div class="col-12 col-lg-8">
+            <div class="saas-card h-100">
+                <div class="saas-card-header">
+                    <h2 class="saas-card-title">Sales Trend Over Time</h2>
+                    <div class="btn-group btn-group-sm" role="group" aria-label="Trend granularity">
+                        <button type="button" class="btn btn-outline-primary active" data-granularity="daily">Daily</button>
+                        <button type="button" class="btn btn-outline-primary" data-granularity="weekly">Weekly</button>
+                        <button type="button" class="btn btn-outline-primary" data-granularity="monthly">Monthly</button>
+                    </div>
+                </div>
+                <div class="saas-card-body">
+                    <div id="analyticsTrendEmpty" class="empty-state">
+                        <i class="bi bi-bar-chart-line"></i>
+                        <div class="empty-state-title">No Sales Analytics Available</div>
+                        <div class="empty-state-desc">Upload and process a dataset to inspect daily, weekly, and monthly sales trends.</div>
+                        <a href="upload.html" class="btn btn-sm btn-primary">Upload Dataset</a>
+                    </div>
+                    <div id="analyticsTrendWrap" class="chart-container d-none">
+                        <canvas id="analyticsTrendChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-4">
+            <div class="saas-card h-100">
+                <div class="saas-card-header">
+                    <h2 class="saas-card-title">Category-wise Revenue</h2>
+                </div>
+                <div class="saas-card-body">
+                    <div id="analyticsCategoryEmpty" class="empty-state">
+                        <i class="bi bi-pie-chart"></i>
+                        <div class="empty-state-title">No Category Revenue Data</div>
+                        <div class="empty-state-desc">Category shares are calculated from actual uploaded sales rows.</div>
+                    </div>
+                    <div id="analyticsCategoryWrap" class="chart-container d-none">
+                        <canvas id="analyticsCategoryChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Best & Lowest Selling Products -->
+    <div class="row g-3">
+        <div class="col-12 col-lg-6">
+            <div class="saas-card h-100">
+                <div class="saas-card-header">
+                    <h2 class="saas-card-title">Best-Selling Products</h2>
+                    <span class="badge badge-soft-success">Top 5 by Units</span>
+                </div>
+                <div class="saas-card-body">
+                    <div id="bestSellingEmpty" class="empty-state">
+                        <i class="bi bi-award"></i>
+                        <div class="empty-state-title">No Best-Selling Products Yet</div>
+                        <div class="empty-state-desc">Rankings appear after dataset processing.</div>
+                    </div>
+                    <div id="bestSellingTableWrap" class="table-responsive d-none">
+                        <table class="table table-hover table-sm mb-0">
+                            <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Category</th>
+                                <th class="text-end">Units Sold</th>
+                                <th class="text-end">Revenue</th>
+                            </tr>
+                            </thead>
+                            <tbody id="bestSellingBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-6">
+            <div class="saas-card h-100">
+                <div class="saas-card-header">
+                    <h2 class="saas-card-title">Lowest-Selling Products</h2>
+                    <span class="badge badge-soft-warning">Bottom 5 by Units</span>
+                </div>
+                <div class="saas-card-body">
+                    <div id="lowestSellingEmpty" class="empty-state">
+                        <i class="bi bi-arrow-down-circle"></i>
+                        <div class="empty-state-title">No Low-Velocity Products Yet</div>
+                        <div class="empty-state-desc">Slow-moving SKUs appear after dataset processing.</div>
+                    </div>
+                    <div id="lowestSellingTableWrap" class="table-responsive d-none">
+                        <table class="table table-hover table-sm mb-0">
+                            <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Category</th>
+                                <th class="text-end">Units Sold</th>
+                                <th class="text-end">Revenue</th>
+                            </tr>
+                            </thead>
+                            <tbody id="lowestSellingBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/analytics.js"></script>
+</body>
+</html>

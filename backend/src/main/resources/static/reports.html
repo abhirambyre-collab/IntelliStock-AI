@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports & Export | IntelliStock AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body data-page="reports" data-title="Reports & Export">
+<div id="pageContent">
+    <div id="reportsEmptyState" class="saas-card p-4 mb-4 d-none">
+        <div class="empty-state">
+            <i class="bi bi-file-earmark-spreadsheet"></i>
+            <div class="empty-state-title">Select an Analyzed Dataset to Export Reports</div>
+            <div class="empty-state-desc">
+                Once a dataset is uploaded and analyzed, you can download forecasting, restocking, and full summary reports as CSV or Excel.
+            </div>
+            <a href="upload.html" class="btn btn-sm btn-primary">Upload Dataset</a>
+        </div>
+    </div>
+
+    <section id="analysisSummary" class="mb-4" aria-live="polite">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+            <div>
+                <h2 class="h5 fw-bold mb-1">Analysis summary</h2>
+                <div id="summaryDatasetLabel" class="small text-secondary">Loading selected dataset…</div>
+            </div>
+            <span id="summaryStatus" class="badge text-bg-light">Loading</span>
+        </div>
+        <div id="summaryLoading" class="saas-card p-4 text-center text-secondary">Loading analysis summary…</div>
+        <div id="summaryError" class="alert alert-warning d-none" role="status"></div>
+        <div id="summaryContent" class="d-none">
+            <div class="row g-3 mb-3">
+                <div class="col-6 col-xl-3"><div class="saas-card p-3 h-100"><div class="small text-secondary">Total revenue</div><div id="summaryRevenue" class="h5 fw-bold mt-2 mb-0">—</div></div></div>
+                <div class="col-6 col-xl-3"><div class="saas-card p-3 h-100"><div class="small text-secondary">Units sold</div><div id="summaryUnits" class="h5 fw-bold mt-2 mb-0">—</div></div></div>
+                <div class="col-6 col-xl-3"><div class="saas-card p-3 h-100"><div class="small text-secondary">Products · active days</div><div id="summaryProductsDays" class="h5 fw-bold mt-2 mb-0">—</div></div></div>
+                <div class="col-6 col-xl-3"><div class="saas-card p-3 h-100"><div class="small text-secondary">Sales date range</div><div id="summaryDateRange" class="small fw-semibold mt-2">—</div></div></div>
+            </div>
+            <div class="row g-3 mb-3">
+                <div class="col-12 col-lg-4"><div class="saas-card p-3 h-100"><h3 class="h6 fw-bold">Demand forecast</h3><div id="summaryForecast" class="small text-secondary">—</div></div></div>
+                <div class="col-12 col-lg-4"><div class="saas-card p-3 h-100"><h3 class="h6 fw-bold">Restocking</h3><div id="summaryRestock" class="small text-secondary">—</div></div></div>
+                <div class="col-12 col-lg-4"><div class="saas-card p-3 h-100"><h3 class="h6 fw-bold">Anomalies</h3><div id="summaryAnomalies" class="small text-secondary">—</div></div></div>
+            </div>
+            <div class="row g-3">
+                <div class="col-12 col-lg-6"><div class="saas-card p-3 h-100"><h3 class="h6 fw-bold">Category performance</h3><div class="table-responsive"><table class="table table-sm align-middle mb-0"><thead><tr><th>Category</th><th class="text-end">Units</th><th class="text-end">Revenue</th><th class="text-end">Share</th></tr></thead><tbody id="categoryRows"></tbody></table></div></div></div>
+                <div class="col-12 col-lg-6"><div class="saas-card p-3 h-100"><h3 class="h6 fw-bold">Top selling products</h3><div class="table-responsive"><table class="table table-sm align-middle mb-0"><thead><tr><th>Product</th><th class="text-end">Units</th><th class="text-end">Revenue</th></tr></thead><tbody id="topProductRows"></tbody></table></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="row g-3">
+        <div class="col-12 col-md-6 col-xl-3">
+            <div class="saas-card h-100 p-4 d-flex flex-column justify-content-between">
+                <div>
+                    <span class="kpi-icon kpi-icon-blue mb-3"><i class="bi bi-clipboard-data"></i></span>
+                    <h2 class="h6 fw-bold">Executive Summary</h2>
+                    <p class="small text-secondary">Dataset quality, sales KPIs, forecast totals, stock alerts, and anomaly counts.</p>
+                </div>
+                <div class="d-flex gap-2 mt-3">
+                    <button type="button" class="btn btn-outline-primary btn-sm export-btn" data-type="summary" data-format="csv" disabled><i class="bi bi-filetype-csv me-1"></i> CSV</button>
+                    <button type="button" class="btn btn-primary btn-sm export-btn" data-type="summary" data-format="xlsx" disabled><i class="bi bi-file-earmark-excel me-1"></i> Excel</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-xl-3">
+            <div class="saas-card h-100 p-4 d-flex flex-column justify-content-between">
+                <div>
+                    <span class="kpi-icon kpi-icon-blue mb-3"><i class="bi bi-graph-up"></i></span>
+                    <h2 class="h6 fw-bold">Demand Forecast Report</h2>
+                    <p class="small text-secondary">7-day and 30-day predicted demand per SKU, model used, and MAE/RMSE metrics.</p>
+                </div>
+                <div class="d-flex gap-2 mt-3">
+                    <button type="button" class="btn btn-outline-primary btn-sm export-btn" data-type="forecast" data-format="csv" disabled>
+                        <i class="bi bi-filetype-csv me-1"></i> CSV
+                    </button>
+                    <button type="button" class="btn btn-primary btn-sm export-btn" data-type="forecast" data-format="xlsx" disabled>
+                        <i class="bi bi-file-earmark-excel me-1"></i> Excel
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-3">
+            <div class="saas-card h-100 p-4 d-flex flex-column justify-content-between">
+                <div>
+                    <span class="kpi-icon kpi-icon-green mb-3"><i class="bi bi-box-seam"></i></span>
+                    <h2 class="h6 fw-bold">Restocking Plan Report</h2>
+                    <p class="small text-secondary">Current stock, reorder points, safety stock, stock status, and recommended order quantities.</p>
+                </div>
+                <div class="d-flex gap-2 mt-3">
+                    <button type="button" class="btn btn-outline-primary btn-sm export-btn" data-type="restock" data-format="csv" disabled>
+                        <i class="bi bi-filetype-csv me-1"></i> CSV
+                    </button>
+                    <button type="button" class="btn btn-primary btn-sm export-btn" data-type="restock" data-format="xlsx" disabled>
+                        <i class="bi bi-file-earmark-excel me-1"></i> Excel
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-3">
+            <div class="saas-card h-100 p-4 d-flex flex-column justify-content-between">
+                <div>
+                    <span class="kpi-icon kpi-icon-purple mb-3"><i class="bi bi-journal-check"></i></span>
+                    <h2 class="h6 fw-bold">Complete Analysis Workbook</h2>
+                    <p class="small text-secondary">Multi-sheet summary covering KPIs, product forecasts, restocking actions, and anomalies.</p>
+                </div>
+                <div class="d-flex gap-2 mt-3">
+                    <button type="button" class="btn btn-outline-primary btn-sm export-btn" data-type="full" data-format="csv" disabled>
+                        <i class="bi bi-filetype-csv me-1"></i> CSV
+                    </button>
+                    <button type="button" class="btn btn-primary btn-sm export-btn" data-type="full" data-format="xlsx" disabled>
+                        <i class="bi bi-file-earmark-excel me-1"></i> Excel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/reports.js"></script>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Dataset | IntelliStock AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body data-page="upload" data-title="Upload, Validate & Process Dataset">
+<div id="pageContent">
+    <div class="row g-4">
+        <!-- Upload Card -->
+        <div class="col-12 col-lg-7">
+            <div class="saas-card h-100">
+                <div class="saas-card-header">
+                    <h2 class="saas-card-title">Upload Retail Sales Dataset</h2>
+                    <span class="badge badge-soft-info">CSV / XLSX / XLS</span>
+                </div>
+                <div class="saas-card-body">
+                    <div class="mb-3">
+                        <label for="datasetNameInput" class="form-label fw-semibold small">Dataset Name (optional)</label>
+                        <input id="datasetNameInput" type="text" class="form-control" placeholder="e.g. Q1 Retail Sales 2026">
+                    </div>
+
+                    <div id="uploadDropzone" class="dropzone mb-3">
+                        <i class="bi bi-file-earmark-arrow-up fs-1 text-primary d-block mb-2"></i>
+                        <div class="fw-semibold mb-1">Drag &amp; drop your CSV or Excel file here</div>
+                        <div class="text-secondary small mb-3">Maximum file size: 200 MB</div>
+                        <input id="datasetFileInput" type="file" accept=".csv,.xlsx,.xls" class="d-none">
+                        <button id="browseFileBtn" type="button" class="btn btn-outline-primary btn-sm">
+                            <i class="bi bi-folder2-open me-1"></i> Choose File
+                        </button>
+                    </div>
+
+                    <!-- Selected file indicator -->
+                    <div id="selectedFileCard" class="alert alert-light border d-none justify-content-between align-items-center mb-3">
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="bi bi-file-earmark-check text-success fs-4"></i>
+                            <div>
+                                <div id="selectedFileName" class="fw-semibold small"></div>
+                                <div id="selectedFileMeta" class="text-muted" style="font-size: 0.75rem;"></div>
+                            </div>
+                        </div>
+                        <button id="clearFileBtn" type="button" class="btn btn-sm btn-outline-secondary">Remove</button>
+                    </div>
+
+                    <!-- Upload Progress Bar -->
+                    <div id="uploadProgressWrapper" class="d-none mb-3">
+                        <div class="d-flex justify-content-between small mb-1">
+                            <span id="uploadProgressLabel" class="fw-semibold text-primary">Uploading...</span>
+                            <span id="uploadProgressPercent" class="text-muted">0%</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div id="uploadProgressBar" class="progress-bar progress-bar-striped progress-bar-animated"
+                                 role="progressbar" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div id="uploadStatusAlert" class="alert d-none mb-3" role="alert"></div>
+
+                    <div class="d-flex flex-wrap gap-2 align-items-center">
+                        <button id="uploadValidateBtn" type="button" class="btn btn-primary" disabled>
+                            <i class="bi bi-upload me-1"></i> Upload &amp; Validate
+                        </button>
+                        <button id="processDatasetBtn" type="button" class="btn btn-success" disabled>
+                            <i class="bi bi-database-fill-gear me-1"></i> Process Dataset
+                        </button>
+                        <span id="processingStatusBadge" class="badge badge-soft-info d-none ms-auto">NOT PROCESSED</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Column Guide Card -->
+        <div class="col-12 col-lg-5">
+            <div class="saas-card h-100">
+                <div class="saas-card-header">
+                    <h2 class="saas-card-title">Expected Dataset Columns</h2>
+                </div>
+                <div class="saas-card-body">
+                    <p class="small text-secondary mb-3">
+                        Reasonable column-name variations (spaces, CamelCase, or common aliases) are supported.
+                    </p>
+                    <ul class="list-group list-group-flush small">
+                        <li class="list-group-item px-0 d-flex justify-content-between">
+                            <code>Date</code> <span class="text-muted">YYYY-MM-DD, DD/MM/YYYY, or Excel date</span>
+                        </li>
+                        <li class="list-group-item px-0 d-flex justify-content-between">
+                            <code>Product_ID</code> <span class="text-muted">SKU / Item ID</span>
+                        </li>
+                        <li class="list-group-item px-0 d-flex justify-content-between">
+                            <code>Product_Name</code> <span class="text-muted">Display name</span>
+                        </li>
+                        <li class="list-group-item px-0 d-flex justify-content-between">
+                            <code>Category</code> <span class="text-muted">Department / Category</span>
+                        </li>
+                        <li class="list-group-item px-0 d-flex justify-content-between">
+                            <code>Quantity_Sold</code> <span class="text-muted">Units sold (&ge; 0)</span>
+                        </li>
+                        <li class="list-group-item px-0 d-flex justify-content-between">
+                            <code>Unit_Price</code> <span class="text-muted">Price per unit (&gt; 0)</span>
+                        </li>
+                        <li class="list-group-item px-0 d-flex justify-content-between">
+                            <code>Revenue</code> <span class="text-muted">Computed if omitted</span>
+                        </li>
+                        <li class="list-group-item px-0 d-flex justify-content-between">
+                            <code>Current_Stock</code> <span class="text-muted">Available inventory units</span>
+                        </li>
+                        <li class="list-group-item px-0 d-flex justify-content-between">
+                            <code>Supplier_Lead_Time</code> <span class="text-muted">Restock lead days</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 5: Processing Progress & Summary Card -->
+        <div id="processingSummarySection" class="col-12 d-none">
+            <div class="saas-card">
+                <div class="saas-card-header">
+                    <h2 class="saas-card-title">Dataset Processing &amp; Database Storage Summary</h2>
+                    <span id="procSummaryBadge" class="badge badge-soft-info">STATUS</span>
+                </div>
+                <div class="saas-card-body">
+                    <div id="processingProgressBox" class="d-none mb-3">
+                        <div class="d-flex justify-content-between small mb-1">
+                            <span class="fw-semibold text-success">
+                                <span class="spinner-border spinner-border-sm me-1" role="status"></span>
+                                Cleaning records and persisting products &amp; sales to MySQL...
+                            </span>
+                            <span class="text-muted">In Progress</span>
+                        </div>
+                        <div class="progress" style="height: 8px;">
+                            <div class="progress-bar bg-success progress-bar-striped progress-bar-animated" style="width: 100%;"></div>
+                        </div>
+                    </div>
+
+                    <div id="processingMessageAlert" class="alert d-none mb-3" role="alert"></div>
+
+                    <div id="processingMetricsRow" class="row g-2 d-none">
+                        <div class="col-6 col-md-3">
+                            <div class="p-2 border rounded bg-light">
+                                <div class="text-muted" style="font-size: 0.72rem;">TOTAL RECORDS PROCESSED</div>
+                                <div id="procTotalRows" class="fw-bold fs-5">0</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-2 border rounded bg-light">
+                                <div class="text-muted" style="font-size: 0.72rem;">STORED SALES RECORDS</div>
+                                <div id="procStoredRows" class="fw-bold fs-5 text-success">0</div>
+                                <div id="procEntitySub" class="text-muted" style="font-size: 0.72rem;"></div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-2 border rounded bg-light">
+                                <div class="text-muted" style="font-size: 0.72rem;">DUPLICATE RECORDS</div>
+                                <div id="procDuplicateRows" class="fw-bold fs-5 text-warning">0</div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="p-2 border rounded bg-light">
+                                <div class="text-muted" style="font-size: 0.72rem;">REJECTED RECORDS</div>
+                                <div id="procRejectedRows" class="fw-bold fs-5 text-danger">0</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 5: Stored Products, Sales Records & Processing History Tabs -->
+        <div id="storedRecordsSection" class="col-12 d-none">
+            <div class="saas-card">
+                <div class="saas-card-header flex-wrap">
+                    <h2 class="saas-card-title">Stored MySQL Records</h2>
+                    <ul class="nav nav-pills nav-pills-sm gap-1" id="storedDataTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active btn-sm py-1 px-3" id="products-tab" data-bs-toggle="tab"
+                                    data-bs-target="#productsPane" type="button" role="tab">
+                                Products (<span id="storedProductsCount">0</span>)
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link btn-sm py-1 px-3" id="sales-tab" data-bs-toggle="tab"
+                                    data-bs-target="#salesPane" type="button" role="tab">
+                                Sales Records (<span id="storedSalesCount">0</span>)
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link btn-sm py-1 px-3" id="history-tab" data-bs-toggle="tab"
+                                    data-bs-target="#historyPane" type="button" role="tab">
+                                Processing History
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+                <div class="saas-card-body">
+                    <div class="tab-content">
+                        <!-- Stored Products Tab -->
+                        <div class="tab-pane fade show active" id="productsPane" role="tabpanel">
+                            <div class="table-responsive">
+                                <table class="table table-hover table-sm mb-0">
+                                    <thead>
+                                    <tr>
+                                        <th>Product ID</th>
+                                        <th>Product Name</th>
+                                        <th>Category</th>
+                                        <th class="text-end">Unit Price</th>
+                                        <th class="text-end">Current Stock</th>
+                                        <th class="text-end">Lead Time (Days)</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody id="storedProductsBody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Stored Sales Records Tab -->
+                        <div class="tab-pane fade" id="salesPane" role="tabpanel">
+                            <div class="table-responsive mb-2">
+                                <table class="table table-hover table-sm mb-0">
+                                    <thead>
+                                    <tr>
+                                        <th>Sale Date</th>
+                                        <th>Product ID</th>
+                                        <th>Product Name</th>
+                                        <th>Category</th>
+                                        <th class="text-end">Qty Sold</th>
+                                        <th class="text-end">Unit Price</th>
+                                        <th class="text-end">Revenue</th>
+                                        <th class="text-end">Stock Snapshot</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody id="storedSalesBody"></tbody>
+                                </table>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center small text-muted">
+                                <span id="salesPaginationInfo">Page 1</span>
+                                <div class="btn-group btn-group-sm">
+                                    <button id="salesPrevBtn" type="button" class="btn btn-outline-secondary" disabled>Previous</button>
+                                    <button id="salesNextBtn" type="button" class="btn btn-outline-secondary" disabled>Next</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Processing History Tab -->
+                        <div class="tab-pane fade" id="historyPane" role="tabpanel">
+                            <div class="table-responsive">
+                                <table class="table table-hover table-sm mb-0">
+                                    <thead>
+                                    <tr>
+                                        <th>Started At</th>
+                                        <th>Status</th>
+                                        <th class="text-end">Processed</th>
+                                        <th class="text-end">Stored</th>
+                                        <th class="text-end">Duplicates</th>
+                                        <th class="text-end">Rejected</th>
+                                        <th>Summary Message</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody id="processingHistoryBody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dataset Preview & Validation Summary -->
+        <div class="col-12">
+            <div class="saas-card">
+                <div class="saas-card-header">
+                    <h2 class="saas-card-title">Dataset Preview &amp; Validation Summary</h2>
+                    <span id="previewBadge" class="badge badge-soft-info d-none">First 25 valid rows</span>
+                </div>
+                <div class="saas-card-body">
+                    <div id="validationSummaryBar" class="d-none mb-3">
+                        <div class="row g-2 mb-3">
+                            <div class="col-6 col-md-3">
+                                <div class="p-2 border rounded bg-light">
+                                    <div class="text-muted" style="font-size: 0.72rem;">TOTAL ROWS</div>
+                                    <div id="valTotalRows" class="fw-bold fs-5">0</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="p-2 border rounded bg-light">
+                                    <div class="text-muted" style="font-size: 0.72rem;">VALID ROWS</div>
+                                    <div id="valValidRows" class="fw-bold fs-5 text-success">0</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="p-2 border rounded bg-light">
+                                    <div class="text-muted" style="font-size: 0.72rem;">DUPLICATES SKIPPED</div>
+                                    <div id="valDupRows" class="fw-bold fs-5 text-warning">0</div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="p-2 border rounded bg-light">
+                                    <div class="text-muted" style="font-size: 0.72rem;">INVALID ROWS SKIPPED</div>
+                                    <div id="valInvalidRows" class="fw-bold fs-5 text-danger">0</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="columnMappingContainer" class="mb-3"></div>
+                        <div id="validationWarningsBox" class="alert alert-warning small d-none mb-3"></div>
+                    </div>
+
+                    <div id="previewEmptyState" class="empty-state">
+                        <i class="bi bi-table"></i>
+                        <div class="empty-state-title">No Dataset Preview Loaded</div>
+                        <div class="empty-state-desc">
+                            Select and upload a CSV or Excel dataset above—or click Preview on an uploaded dataset below—to inspect rows and validation metrics.
+                        </div>
+                    </div>
+
+                    <div id="previewTableWrapper" class="table-responsive d-none">
+                        <table class="table table-hover table-sm mb-0">
+                            <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Date</th>
+                                <th>Product ID</th>
+                                <th>Product Name</th>
+                                <th>Category</th>
+                                <th class="text-end">Qty Sold</th>
+                                <th class="text-end">Unit Price</th>
+                                <th class="text-end">Revenue</th>
+                                <th class="text-end">Stock</th>
+                                <th class="text-end">Lead Time (d)</th>
+                            </tr>
+                            </thead>
+                            <tbody id="previewTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Uploaded Datasets History -->
+        <div class="col-12">
+            <div class="saas-card">
+                <div class="saas-card-header">
+                    <h2 class="saas-card-title">Uploaded Datasets</h2>
+                    <button id="refreshDatasetsBtn" type="button" class="btn btn-outline-secondary btn-sm">
+                        <i class="bi bi-arrow-clockwise me-1"></i> Refresh
+                    </button>
+                </div>
+                <div class="saas-card-body">
+                    <div id="datasetsEmptyState" class="empty-state">
+                        <i class="bi bi-folder2-open"></i>
+                        <div class="empty-state-title">No Datasets Uploaded Yet</div>
+                        <div class="empty-state-desc">Uploaded CSV and Excel datasets stored in MySQL will appear here.</div>
+                    </div>
+                    <div id="datasetsTableWrapper" class="table-responsive d-none">
+                        <table class="table table-hover table-sm mb-0">
+                            <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Dataset Name</th>
+                                <th>Filename</th>
+                                <th>Type</th>
+                                <th class="text-end">Valid / Total</th>
+                                <th>Status</th>
+                                <th>Uploaded At</th>
+                                <th class="text-end">Actions</th>
+                            </tr>
+                            </thead>
+                            <tbody id="datasetsTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/upload.js"></script>
+</body>
+</html>

@@ -1,0 +1,1081 @@
+Date,Product_ID,Product_Name,Category,Quantity_Sold,Unit_Price,Revenue,Current_Stock,Supplier_Lead_Time
+2026-01-01,P101,Basmati Rice 5kg,Grocery,28,350.00,9800.00,45,5
+2026-01-01,P102,Sunflower Oil 1L,Grocery,24,150.00,3600.00,85,4
+2026-01-01,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-01-01,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-01-01,P201,Amul Butter 500g,Dairy & Bakery,22,275.00,6050.00,110,2
+2026-01-01,P202,Fresh Milk 1L,Dairy & Bakery,44,64.00,2816.00,25,1
+2026-01-01,P301,Masala Noodles Pack,Snacks & Beverages,37,84.00,3108.00,390,3
+2026-01-01,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-01-01,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-01-01,P401,Detergent Powder 4kg,Household,16,490.00,7840.00,180,5
+2026-01-01,P402,Dishwash Liquid 750ml,Household,18,155.00,2790.00,55,4
+2026-01-01,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-01-02,P101,Basmati Rice 5kg,Grocery,36,350.00,12600.00,45,5
+2026-01-02,P102,Sunflower Oil 1L,Grocery,29,150.00,4350.00,85,4
+2026-01-02,P103,Toor Dal 1kg,Grocery,22,165.00,3630.00,260,5
+2026-01-02,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-01-02,P201,Amul Butter 500g,Dairy & Bakery,27,275.00,7425.00,110,2
+2026-01-02,P202,Fresh Milk 1L,Dairy & Bakery,71,64.00,4544.00,25,1
+2026-01-02,P301,Masala Noodles Pack,Snacks & Beverages,42,84.00,3528.00,390,3
+2026-01-02,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-01-02,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-01-02,P401,Detergent Powder 4kg,Household,16,490.00,7840.00,180,5
+2026-01-02,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-01-02,P501,Herbal Shampoo 650ml,Personal Care,17,380.00,6460.00,22,6
+2026-01-03,P101,Basmati Rice 5kg,Grocery,44,350.00,15400.00,45,5
+2026-01-03,P102,Sunflower Oil 1L,Grocery,34,150.00,5100.00,85,4
+2026-01-03,P103,Toor Dal 1kg,Grocery,29,165.00,4785.00,260,5
+2026-01-03,P104,Whole Wheat Atta 10kg,Grocery,31,420.00,13020.00,30,6
+2026-01-03,P201,Amul Butter 500g,Dairy & Bakery,33,275.00,9075.00,110,2
+2026-01-03,P202,Fresh Milk 1L,Dairy & Bakery,69,64.00,4416.00,25,1
+2026-01-03,P301,Masala Noodles Pack,Snacks & Beverages,52,84.00,4368.00,390,3
+2026-01-03,P302,Instant Coffee 200g,Snacks & Beverages,15,320.00,4800.00,95,4
+2026-01-03,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-01-03,P401,Detergent Powder 4kg,Household,21,490.00,10290.00,180,5
+2026-01-03,P402,Dishwash Liquid 750ml,Household,23,155.00,3565.00,55,4
+2026-01-03,P501,Herbal Shampoo 650ml,Personal Care,20,380.00,7600.00,22,6
+2026-01-04,P101,Basmati Rice 5kg,Grocery,44,350.00,15400.00,45,5
+2026-01-04,P102,Sunflower Oil 1L,Grocery,32,150.00,4800.00,85,4
+2026-01-04,P103,Toor Dal 1kg,Grocery,31,165.00,5115.00,260,5
+2026-01-04,P104,Whole Wheat Atta 10kg,Grocery,28,420.00,11760.00,30,6
+2026-01-04,P201,Amul Butter 500g,Dairy & Bakery,32,275.00,8800.00,110,2
+2026-01-04,P202,Fresh Milk 1L,Dairy & Bakery,75,64.00,4800.00,25,1
+2026-01-04,P301,Masala Noodles Pack,Snacks & Beverages,52,84.00,4368.00,390,3
+2026-01-04,P302,Instant Coffee 200g,Snacks & Beverages,19,320.00,6080.00,95,4
+2026-01-04,P303,Green Tea 100 Bags,Snacks & Beverages,14,240.00,3360.00,20,7
+2026-01-04,P401,Detergent Powder 4kg,Household,23,490.00,11270.00,180,5
+2026-01-04,P402,Dishwash Liquid 750ml,Household,27,155.00,4185.00,55,4
+2026-01-04,P501,Herbal Shampoo 650ml,Personal Care,20,380.00,7600.00,22,6
+2026-01-05,P101,Basmati Rice 5kg,Grocery,29,350.00,10150.00,45,5
+2026-01-05,P102,Sunflower Oil 1L,Grocery,24,150.00,3600.00,85,4
+2026-01-05,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-01-05,P104,Whole Wheat Atta 10kg,Grocery,24,420.00,10080.00,30,6
+2026-01-05,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-01-05,P202,Fresh Milk 1L,Dairy & Bakery,70,64.00,4480.00,25,1
+2026-01-05,P301,Masala Noodles Pack,Snacks & Beverages,35,84.00,2940.00,390,3
+2026-01-05,P302,Instant Coffee 200g,Snacks & Beverages,11,320.00,3520.00,95,4
+2026-01-05,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-01-05,P401,Detergent Powder 4kg,Household,19,490.00,9310.00,180,5
+2026-01-05,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-01-05,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-01-06,P101,Basmati Rice 5kg,Grocery,32,350.00,11200.00,45,5
+2026-01-06,P102,Sunflower Oil 1L,Grocery,23,150.00,3450.00,85,4
+2026-01-06,P103,Toor Dal 1kg,Grocery,16,165.00,2640.00,260,5
+2026-01-06,P104,Whole Wheat Atta 10kg,Grocery,19,420.00,7980.00,30,6
+2026-01-06,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-01-06,P202,Fresh Milk 1L,Dairy & Bakery,41,64.00,2624.00,25,1
+2026-01-06,P301,Masala Noodles Pack,Snacks & Beverages,33,84.00,2772.00,390,3
+2026-01-06,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-01-06,P303,Green Tea 100 Bags,Snacks & Beverages,8,240.00,1920.00,20,7
+2026-01-06,P401,Detergent Powder 4kg,Household,16,490.00,7840.00,180,5
+2026-01-06,P402,Dishwash Liquid 750ml,Household,18,155.00,2790.00,55,4
+2026-01-06,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-01-07,P101,Basmati Rice 5kg,Grocery,29,350.00,10150.00,45,5
+2026-01-07,P102,Sunflower Oil 1L,Grocery,21,150.00,3150.00,85,4
+2026-01-07,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-01-07,P104,Whole Wheat Atta 10kg,Grocery,18,420.00,7560.00,30,6
+2026-01-07,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-01-07,P202,Fresh Milk 1L,Dairy & Bakery,47,64.00,3008.00,25,1
+2026-01-07,P301,Masala Noodles Pack,Snacks & Beverages,33,84.00,2772.00,390,3
+2026-01-07,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-01-07,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-01-07,P401,Detergent Powder 4kg,Household,14,490.00,6860.00,180,5
+2026-01-07,P402,Dishwash Liquid 750ml,Household,13,155.00,2015.00,55,4
+2026-01-07,P501,Herbal Shampoo 650ml,Personal Care,11,380.00,4180.00,22,6
+2026-01-08,P101,Basmati Rice 5kg,Grocery,26,350.00,9100.00,45,5
+2026-01-08,P102,Sunflower Oil 1L,Grocery,24,150.00,3600.00,85,4
+2026-01-08,P103,Toor Dal 1kg,Grocery,21,165.00,3465.00,260,5
+2026-01-08,P104,Whole Wheat Atta 10kg,Grocery,20,420.00,8400.00,30,6
+2026-01-08,P201,Amul Butter 500g,Dairy & Bakery,22,275.00,6050.00,110,2
+2026-01-08,P202,Fresh Milk 1L,Dairy & Bakery,51,64.00,3264.00,25,1
+2026-01-08,P301,Masala Noodles Pack,Snacks & Beverages,38,84.00,3192.00,390,3
+2026-01-08,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-01-08,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-01-08,P401,Detergent Powder 4kg,Household,13,490.00,6370.00,180,5
+2026-01-08,P402,Dishwash Liquid 750ml,Household,19,155.00,2945.00,55,4
+2026-01-08,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-01-09,P101,Basmati Rice 5kg,Grocery,36,350.00,12600.00,45,5
+2026-01-09,P102,Sunflower Oil 1L,Grocery,27,150.00,4050.00,85,4
+2026-01-09,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-01-09,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-01-09,P201,Amul Butter 500g,Dairy & Bakery,28,275.00,7700.00,110,2
+2026-01-09,P202,Fresh Milk 1L,Dairy & Bakery,60,64.00,3840.00,25,1
+2026-01-09,P301,Masala Noodles Pack,Snacks & Beverages,37,84.00,3108.00,390,3
+2026-01-09,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-01-09,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-01-09,P401,Detergent Powder 4kg,Household,20,490.00,9800.00,180,5
+2026-01-09,P402,Dishwash Liquid 750ml,Household,21,155.00,3255.00,55,4
+2026-01-09,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-01-10,P101,Basmati Rice 5kg,Grocery,31,350.00,10850.00,45,5
+2026-01-10,P102,Sunflower Oil 1L,Grocery,34,150.00,5100.00,85,4
+2026-01-10,P103,Toor Dal 1kg,Grocery,27,165.00,4455.00,260,5
+2026-01-10,P104,Whole Wheat Atta 10kg,Grocery,27,420.00,11340.00,30,6
+2026-01-10,P201,Amul Butter 500g,Dairy & Bakery,27,275.00,7425.00,110,2
+2026-01-10,P202,Fresh Milk 1L,Dairy & Bakery,69,64.00,4416.00,25,1
+2026-01-10,P301,Masala Noodles Pack,Snacks & Beverages,53,84.00,4452.00,390,3
+2026-01-10,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-01-10,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-01-10,P401,Detergent Powder 4kg,Household,22,490.00,10780.00,180,5
+2026-01-10,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-01-10,P501,Herbal Shampoo 650ml,Personal Care,17,380.00,6460.00,22,6
+2026-01-11,P101,Basmati Rice 5kg,Grocery,38,350.00,13300.00,45,5
+2026-01-11,P102,Sunflower Oil 1L,Grocery,28,150.00,4200.00,85,4
+2026-01-11,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-01-11,P104,Whole Wheat Atta 10kg,Grocery,25,420.00,10500.00,30,6
+2026-01-11,P201,Amul Butter 500g,Dairy & Bakery,31,275.00,8525.00,110,2
+2026-01-11,P202,Fresh Milk 1L,Dairy & Bakery,69,64.00,4416.00,25,1
+2026-01-11,P301,Masala Noodles Pack,Snacks & Beverages,55,84.00,4620.00,390,3
+2026-01-11,P302,Instant Coffee 200g,Snacks & Beverages,16,320.00,5120.00,95,4
+2026-01-11,P303,Green Tea 100 Bags,Snacks & Beverages,14,240.00,3360.00,20,7
+2026-01-11,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-01-11,P402,Dishwash Liquid 750ml,Household,23,155.00,3565.00,55,4
+2026-01-11,P501,Herbal Shampoo 650ml,Personal Care,18,380.00,6840.00,22,6
+2026-01-12,P101,Basmati Rice 5kg,Grocery,33,350.00,11550.00,45,5
+2026-01-12,P102,Sunflower Oil 1L,Grocery,18,150.00,2700.00,85,4
+2026-01-12,P103,Toor Dal 1kg,Grocery,21,165.00,3465.00,260,5
+2026-01-12,P104,Whole Wheat Atta 10kg,Grocery,21,420.00,8820.00,30,6
+2026-01-12,P201,Amul Butter 500g,Dairy & Bakery,24,275.00,6600.00,110,2
+2026-01-12,P202,Fresh Milk 1L,Dairy & Bakery,54,64.00,3456.00,25,1
+2026-01-12,P301,Masala Noodles Pack,Snacks & Beverages,33,84.00,2772.00,390,3
+2026-01-12,P302,Instant Coffee 200g,Snacks & Beverages,11,320.00,3520.00,95,4
+2026-01-12,P303,Green Tea 100 Bags,Snacks & Beverages,6,240.00,1440.00,20,7
+2026-01-12,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-01-12,P402,Dishwash Liquid 750ml,Household,16,155.00,2480.00,55,4
+2026-01-12,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-01-13,P101,Basmati Rice 5kg,Grocery,25,350.00,8750.00,45,5
+2026-01-13,P102,Sunflower Oil 1L,Grocery,23,150.00,3450.00,85,4
+2026-01-13,P103,Toor Dal 1kg,Grocery,15,165.00,2475.00,260,5
+2026-01-13,P104,Whole Wheat Atta 10kg,Grocery,19,420.00,7980.00,30,6
+2026-01-13,P201,Amul Butter 500g,Dairy & Bakery,21,275.00,5775.00,110,2
+2026-01-13,P202,Fresh Milk 1L,Dairy & Bakery,54,64.00,3456.00,25,1
+2026-01-13,P301,Masala Noodles Pack,Snacks & Beverages,38,84.00,3192.00,390,3
+2026-01-13,P302,Instant Coffee 200g,Snacks & Beverages,11,320.00,3520.00,95,4
+2026-01-13,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-01-13,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-01-13,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-01-13,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-01-14,P101,Basmati Rice 5kg,Grocery,25,350.00,8750.00,45,5
+2026-01-14,P102,Sunflower Oil 1L,Grocery,25,150.00,3750.00,85,4
+2026-01-14,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-01-14,P104,Whole Wheat Atta 10kg,Grocery,21,420.00,8820.00,30,6
+2026-01-14,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-01-14,P202,Fresh Milk 1L,Dairy & Bakery,52,64.00,3328.00,25,1
+2026-01-14,P301,Masala Noodles Pack,Snacks & Beverages,33,84.00,2772.00,390,3
+2026-01-14,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-01-14,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-01-14,P401,Detergent Powder 4kg,Household,14,490.00,6860.00,180,5
+2026-01-14,P402,Dishwash Liquid 750ml,Household,16,155.00,2480.00,55,4
+2026-01-14,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-01-15,P101,Basmati Rice 5kg,Grocery,27,350.00,9450.00,45,5
+2026-01-15,P102,Sunflower Oil 1L,Grocery,23,150.00,3450.00,85,4
+2026-01-15,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-01-15,P104,Whole Wheat Atta 10kg,Grocery,18,420.00,7560.00,30,6
+2026-01-15,P201,Amul Butter 500g,Dairy & Bakery,16,275.00,4400.00,110,2
+2026-01-15,P202,Fresh Milk 1L,Dairy & Bakery,50,64.00,3200.00,25,1
+2026-01-15,P301,Masala Noodles Pack,Snacks & Beverages,33,84.00,2772.00,390,3
+2026-01-15,P302,Instant Coffee 200g,Snacks & Beverages,10,320.00,3200.00,95,4
+2026-01-15,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-01-15,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-01-15,P402,Dishwash Liquid 750ml,Household,14,155.00,2170.00,55,4
+2026-01-15,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-01-16,P101,Basmati Rice 5kg,Grocery,30,350.00,10500.00,45,5
+2026-01-16,P102,Sunflower Oil 1L,Grocery,21,150.00,3150.00,85,4
+2026-01-16,P103,Toor Dal 1kg,Grocery,21,165.00,3465.00,260,5
+2026-01-16,P104,Whole Wheat Atta 10kg,Grocery,22,420.00,9240.00,30,6
+2026-01-16,P201,Amul Butter 500g,Dairy & Bakery,21,275.00,5775.00,110,2
+2026-01-16,P202,Fresh Milk 1L,Dairy & Bakery,58,64.00,3712.00,25,1
+2026-01-16,P301,Masala Noodles Pack,Snacks & Beverages,39,84.00,3276.00,390,3
+2026-01-16,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-01-16,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-01-16,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-01-16,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-01-16,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-01-17,P101,Basmati Rice 5kg,Grocery,35,350.00,12250.00,45,5
+2026-01-17,P102,Sunflower Oil 1L,Grocery,35,150.00,5250.00,85,4
+2026-01-17,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-01-17,P104,Whole Wheat Atta 10kg,Grocery,27,420.00,11340.00,30,6
+2026-01-17,P201,Amul Butter 500g,Dairy & Bakery,26,275.00,7150.00,110,2
+2026-01-17,P202,Fresh Milk 1L,Dairy & Bakery,64,64.00,4096.00,25,1
+2026-01-17,P301,Masala Noodles Pack,Snacks & Beverages,50,84.00,4200.00,390,3
+2026-01-17,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-01-17,P303,Green Tea 100 Bags,Snacks & Beverages,14,240.00,3360.00,20,7
+2026-01-17,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-01-17,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-01-17,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-01-18,P101,Basmati Rice 5kg,Grocery,33,350.00,11550.00,45,5
+2026-01-18,P102,Sunflower Oil 1L,Grocery,29,150.00,4350.00,85,4
+2026-01-18,P103,Toor Dal 1kg,Grocery,23,165.00,3795.00,260,5
+2026-01-18,P104,Whole Wheat Atta 10kg,Grocery,26,420.00,10920.00,30,6
+2026-01-18,P201,Amul Butter 500g,Dairy & Bakery,21,275.00,5775.00,110,2
+2026-01-18,P202,Fresh Milk 1L,Dairy & Bakery,75,64.00,4800.00,25,1
+2026-01-18,P301,Masala Noodles Pack,Snacks & Beverages,41,84.00,3444.00,390,3
+2026-01-18,P302,Instant Coffee 200g,Snacks & Beverages,17,320.00,5440.00,95,4
+2026-01-18,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-01-18,P401,Detergent Powder 4kg,Household,19,490.00,9310.00,180,5
+2026-01-18,P402,Dishwash Liquid 750ml,Household,27,155.00,4185.00,55,4
+2026-01-18,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-01-19,P101,Basmati Rice 5kg,Grocery,20,350.00,7000.00,45,5
+2026-01-19,P102,Sunflower Oil 1L,Grocery,19,150.00,2850.00,85,4
+2026-01-19,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-01-19,P104,Whole Wheat Atta 10kg,Grocery,20,420.00,8400.00,30,6
+2026-01-19,P201,Amul Butter 500g,Dairy & Bakery,22,275.00,6050.00,110,2
+2026-01-19,P202,Fresh Milk 1L,Dairy & Bakery,44,64.00,2816.00,25,1
+2026-01-19,P301,Masala Noodles Pack,Snacks & Beverages,24,84.00,2016.00,390,3
+2026-01-19,P302,Instant Coffee 200g,Snacks & Beverages,10,320.00,3200.00,95,4
+2026-01-19,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-01-19,P401,Detergent Powder 4kg,Household,14,490.00,6860.00,180,5
+2026-01-19,P402,Dishwash Liquid 750ml,Household,11,155.00,1705.00,55,4
+2026-01-19,P501,Herbal Shampoo 650ml,Personal Care,12,380.00,4560.00,22,6
+2026-01-20,P101,Basmati Rice 5kg,Grocery,29,350.00,10150.00,45,5
+2026-01-20,P102,Sunflower Oil 1L,Grocery,26,150.00,3900.00,85,4
+2026-01-20,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-01-20,P104,Whole Wheat Atta 10kg,Grocery,19,420.00,7980.00,30,6
+2026-01-20,P201,Amul Butter 500g,Dairy & Bakery,16,275.00,4400.00,110,2
+2026-01-20,P202,Fresh Milk 1L,Dairy & Bakery,40,64.00,2560.00,25,1
+2026-01-20,P301,Masala Noodles Pack,Snacks & Beverages,30,84.00,2520.00,390,3
+2026-01-20,P302,Instant Coffee 200g,Snacks & Beverages,11,320.00,3520.00,95,4
+2026-01-20,P303,Green Tea 100 Bags,Snacks & Beverages,8,240.00,1920.00,20,7
+2026-01-20,P401,Detergent Powder 4kg,Household,12,490.00,5880.00,180,5
+2026-01-20,P402,Dishwash Liquid 750ml,Household,13,155.00,2015.00,55,4
+2026-01-20,P501,Herbal Shampoo 650ml,Personal Care,10,380.00,3800.00,22,6
+2026-01-21,P101,Basmati Rice 5kg,Grocery,21,350.00,7350.00,45,5
+2026-01-21,P102,Sunflower Oil 1L,Grocery,22,150.00,3300.00,85,4
+2026-01-21,P103,Toor Dal 1kg,Grocery,11,165.00,1815.00,260,5
+2026-01-21,P104,Whole Wheat Atta 10kg,Grocery,17,420.00,7140.00,30,6
+2026-01-21,P201,Amul Butter 500g,Dairy & Bakery,19,275.00,5225.00,110,2
+2026-01-21,P202,Fresh Milk 1L,Dairy & Bakery,53,64.00,3392.00,25,1
+2026-01-21,P301,Masala Noodles Pack,Snacks & Beverages,30,84.00,2520.00,390,3
+2026-01-21,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-01-21,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-01-21,P401,Detergent Powder 4kg,Household,12,490.00,5880.00,180,5
+2026-01-21,P402,Dishwash Liquid 750ml,Household,14,155.00,2170.00,55,4
+2026-01-21,P501,Herbal Shampoo 650ml,Personal Care,14,380.00,5320.00,22,6
+2026-01-22,P101,Basmati Rice 5kg,Grocery,28,350.00,9800.00,45,5
+2026-01-22,P102,Sunflower Oil 1L,Grocery,22,150.00,3300.00,85,4
+2026-01-22,P103,Toor Dal 1kg,Grocery,24,165.00,3960.00,260,5
+2026-01-22,P104,Whole Wheat Atta 10kg,Grocery,18,420.00,7560.00,30,6
+2026-01-22,P201,Amul Butter 500g,Dairy & Bakery,20,275.00,5500.00,110,2
+2026-01-22,P202,Fresh Milk 1L,Dairy & Bakery,46,64.00,2944.00,25,1
+2026-01-22,P301,Masala Noodles Pack,Snacks & Beverages,28,84.00,2352.00,390,3
+2026-01-22,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-01-22,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-01-22,P401,Detergent Powder 4kg,Household,10,490.00,4900.00,180,5
+2026-01-22,P402,Dishwash Liquid 750ml,Household,14,155.00,2170.00,55,4
+2026-01-22,P501,Herbal Shampoo 650ml,Personal Care,12,380.00,4560.00,22,6
+2026-01-23,P101,Basmati Rice 5kg,Grocery,31,350.00,10850.00,45,5
+2026-01-23,P102,Sunflower Oil 1L,Grocery,20,150.00,3000.00,85,4
+2026-01-23,P103,Toor Dal 1kg,Grocery,14,165.00,2310.00,260,5
+2026-01-23,P104,Whole Wheat Atta 10kg,Grocery,17,420.00,7140.00,30,6
+2026-01-23,P201,Amul Butter 500g,Dairy & Bakery,21,275.00,5775.00,110,2
+2026-01-23,P202,Fresh Milk 1L,Dairy & Bakery,51,64.00,3264.00,25,1
+2026-01-23,P301,Masala Noodles Pack,Snacks & Beverages,35,84.00,2940.00,390,3
+2026-01-23,P302,Instant Coffee 200g,Snacks & Beverages,10,320.00,3200.00,95,4
+2026-01-23,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-01-23,P401,Detergent Powder 4kg,Household,11,490.00,5390.00,180,5
+2026-01-23,P402,Dishwash Liquid 750ml,Household,18,155.00,2790.00,55,4
+2026-01-23,P501,Herbal Shampoo 650ml,Personal Care,14,380.00,5320.00,22,6
+2026-01-24,P101,Basmati Rice 5kg,Grocery,37,350.00,12950.00,45,5
+2026-01-24,P102,Sunflower Oil 1L,Grocery,30,150.00,4500.00,85,4
+2026-01-24,P103,Toor Dal 1kg,Grocery,22,165.00,3630.00,260,5
+2026-01-24,P104,Whole Wheat Atta 10kg,Grocery,28,420.00,11760.00,30,6
+2026-01-24,P201,Amul Butter 500g,Dairy & Bakery,25,275.00,6875.00,110,2
+2026-01-24,P202,Fresh Milk 1L,Dairy & Bakery,57,64.00,3648.00,25,1
+2026-01-24,P301,Masala Noodles Pack,Snacks & Beverages,38,84.00,3192.00,390,3
+2026-01-24,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-01-24,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-01-24,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-01-24,P402,Dishwash Liquid 750ml,Household,21,155.00,3255.00,55,4
+2026-01-24,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-01-25,P101,Basmati Rice 5kg,Grocery,32,350.00,11200.00,45,5
+2026-01-25,P102,Sunflower Oil 1L,Grocery,29,150.00,4350.00,85,4
+2026-01-25,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-01-25,P104,Whole Wheat Atta 10kg,Grocery,25,420.00,10500.00,30,6
+2026-01-25,P201,Amul Butter 500g,Dairy & Bakery,24,275.00,6600.00,110,2
+2026-01-25,P202,Fresh Milk 1L,Dairy & Bakery,58,64.00,3712.00,25,1
+2026-01-25,P301,Masala Noodles Pack,Snacks & Beverages,40,84.00,3360.00,390,3
+2026-01-25,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-01-25,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-01-25,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-01-25,P402,Dishwash Liquid 750ml,Household,24,155.00,3720.00,55,4
+2026-01-25,P501,Herbal Shampoo 650ml,Personal Care,17,380.00,6460.00,22,6
+2026-01-26,P101,Basmati Rice 5kg,Grocery,88,350.00,30800.00,45,5
+2026-01-26,P102,Sunflower Oil 1L,Grocery,22,150.00,3300.00,85,4
+2026-01-26,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-01-26,P104,Whole Wheat Atta 10kg,Grocery,18,420.00,7560.00,30,6
+2026-01-26,P201,Amul Butter 500g,Dairy & Bakery,22,275.00,6050.00,110,2
+2026-01-26,P202,Fresh Milk 1L,Dairy & Bakery,54,64.00,3456.00,25,1
+2026-01-26,P301,Masala Noodles Pack,Snacks & Beverages,31,84.00,2604.00,390,3
+2026-01-26,P302,Instant Coffee 200g,Snacks & Beverages,15,320.00,4800.00,95,4
+2026-01-26,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-01-26,P401,Detergent Powder 4kg,Household,12,490.00,5880.00,180,5
+2026-01-26,P402,Dishwash Liquid 750ml,Household,18,155.00,2790.00,55,4
+2026-01-26,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-01-27,P101,Basmati Rice 5kg,Grocery,29,350.00,10150.00,45,5
+2026-01-27,P102,Sunflower Oil 1L,Grocery,25,150.00,3750.00,85,4
+2026-01-27,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-01-27,P104,Whole Wheat Atta 10kg,Grocery,17,420.00,7140.00,30,6
+2026-01-27,P201,Amul Butter 500g,Dairy & Bakery,19,275.00,5225.00,110,2
+2026-01-27,P202,Fresh Milk 1L,Dairy & Bakery,57,64.00,3648.00,25,1
+2026-01-27,P301,Masala Noodles Pack,Snacks & Beverages,40,84.00,3360.00,390,3
+2026-01-27,P302,Instant Coffee 200g,Snacks & Beverages,15,320.00,4800.00,95,4
+2026-01-27,P303,Green Tea 100 Bags,Snacks & Beverages,12,240.00,2880.00,20,7
+2026-01-27,P401,Detergent Powder 4kg,Household,12,490.00,5880.00,180,5
+2026-01-27,P402,Dishwash Liquid 750ml,Household,19,155.00,2945.00,55,4
+2026-01-27,P501,Herbal Shampoo 650ml,Personal Care,11,380.00,4180.00,22,6
+2026-01-28,P101,Basmati Rice 5kg,Grocery,35,350.00,12250.00,45,5
+2026-01-28,P102,Sunflower Oil 1L,Grocery,25,150.00,3750.00,85,4
+2026-01-28,P103,Toor Dal 1kg,Grocery,17,165.00,2805.00,260,5
+2026-01-28,P104,Whole Wheat Atta 10kg,Grocery,26,420.00,10920.00,30,6
+2026-01-28,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-01-28,P202,Fresh Milk 1L,Dairy & Bakery,42,64.00,2688.00,25,1
+2026-01-28,P301,Masala Noodles Pack,Snacks & Beverages,36,84.00,3024.00,390,3
+2026-01-28,P302,Instant Coffee 200g,Snacks & Beverages,11,320.00,3520.00,95,4
+2026-01-28,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-01-28,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-01-28,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-01-28,P501,Herbal Shampoo 650ml,Personal Care,12,380.00,4560.00,22,6
+2026-01-29,P101,Basmati Rice 5kg,Grocery,31,350.00,10850.00,45,5
+2026-01-29,P102,Sunflower Oil 1L,Grocery,29,150.00,4350.00,85,4
+2026-01-29,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-01-29,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-01-29,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-01-29,P202,Fresh Milk 1L,Dairy & Bakery,50,64.00,3200.00,25,1
+2026-01-29,P301,Masala Noodles Pack,Snacks & Beverages,38,84.00,3192.00,390,3
+2026-01-29,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-01-29,P303,Green Tea 100 Bags,Snacks & Beverages,8,240.00,1920.00,20,7
+2026-01-29,P401,Detergent Powder 4kg,Household,19,490.00,9310.00,180,5
+2026-01-29,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-01-29,P501,Herbal Shampoo 650ml,Personal Care,14,380.00,5320.00,22,6
+2026-01-30,P101,Basmati Rice 5kg,Grocery,34,350.00,11900.00,45,5
+2026-01-30,P102,Sunflower Oil 1L,Grocery,27,150.00,4050.00,85,4
+2026-01-30,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-01-30,P104,Whole Wheat Atta 10kg,Grocery,26,420.00,10920.00,30,6
+2026-01-30,P201,Amul Butter 500g,Dairy & Bakery,28,275.00,7700.00,110,2
+2026-01-30,P202,Fresh Milk 1L,Dairy & Bakery,63,64.00,4032.00,25,1
+2026-01-30,P301,Masala Noodles Pack,Snacks & Beverages,45,84.00,3780.00,390,3
+2026-01-30,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-01-30,P303,Green Tea 100 Bags,Snacks & Beverages,12,240.00,2880.00,20,7
+2026-01-30,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-01-30,P402,Dishwash Liquid 750ml,Household,23,155.00,3565.00,55,4
+2026-01-30,P501,Herbal Shampoo 650ml,Personal Care,18,380.00,6840.00,22,6
+2026-01-31,P101,Basmati Rice 5kg,Grocery,43,350.00,15050.00,45,5
+2026-01-31,P102,Sunflower Oil 1L,Grocery,33,150.00,4950.00,85,4
+2026-01-31,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-01-31,P104,Whole Wheat Atta 10kg,Grocery,30,420.00,12600.00,30,6
+2026-01-31,P201,Amul Butter 500g,Dairy & Bakery,29,275.00,7975.00,110,2
+2026-01-31,P202,Fresh Milk 1L,Dairy & Bakery,82,64.00,5248.00,25,1
+2026-01-31,P301,Masala Noodles Pack,Snacks & Beverages,51,84.00,4284.00,390,3
+2026-01-31,P302,Instant Coffee 200g,Snacks & Beverages,20,320.00,6400.00,95,4
+2026-01-31,P303,Green Tea 100 Bags,Snacks & Beverages,16,240.00,3840.00,20,7
+2026-01-31,P401,Detergent Powder 4kg,Household,22,490.00,10780.00,180,5
+2026-01-31,P402,Dishwash Liquid 750ml,Household,23,155.00,3565.00,55,4
+2026-01-31,P501,Herbal Shampoo 650ml,Personal Care,19,380.00,7220.00,22,6
+2026-02-01,P101,Basmati Rice 5kg,Grocery,44,350.00,15400.00,45,5
+2026-02-01,P102,Sunflower Oil 1L,Grocery,32,150.00,4800.00,85,4
+2026-02-01,P103,Toor Dal 1kg,Grocery,28,165.00,4620.00,260,5
+2026-02-01,P104,Whole Wheat Atta 10kg,Grocery,33,420.00,13860.00,30,6
+2026-02-01,P201,Amul Butter 500g,Dairy & Bakery,31,275.00,8525.00,110,2
+2026-02-01,P202,Fresh Milk 1L,Dairy & Bakery,74,64.00,4736.00,25,1
+2026-02-01,P301,Masala Noodles Pack,Snacks & Beverages,49,84.00,4116.00,390,3
+2026-02-01,P302,Instant Coffee 200g,Snacks & Beverages,20,320.00,6400.00,95,4
+2026-02-01,P303,Green Tea 100 Bags,Snacks & Beverages,13,240.00,3120.00,20,7
+2026-02-01,P401,Detergent Powder 4kg,Household,21,490.00,10290.00,180,5
+2026-02-01,P402,Dishwash Liquid 750ml,Household,25,155.00,3875.00,55,4
+2026-02-01,P501,Herbal Shampoo 650ml,Personal Care,22,380.00,8360.00,22,6
+2026-02-02,P101,Basmati Rice 5kg,Grocery,30,350.00,10500.00,45,5
+2026-02-02,P102,Sunflower Oil 1L,Grocery,28,150.00,4200.00,85,4
+2026-02-02,P103,Toor Dal 1kg,Grocery,23,165.00,3795.00,260,5
+2026-02-02,P104,Whole Wheat Atta 10kg,Grocery,26,420.00,10920.00,30,6
+2026-02-02,P201,Amul Butter 500g,Dairy & Bakery,27,275.00,7425.00,110,2
+2026-02-02,P202,Fresh Milk 1L,Dairy & Bakery,55,64.00,3520.00,25,1
+2026-02-02,P301,Masala Noodles Pack,Snacks & Beverages,43,84.00,3612.00,390,3
+2026-02-02,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-02-02,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-02-02,P401,Detergent Powder 4kg,Household,19,490.00,9310.00,180,5
+2026-02-02,P402,Dishwash Liquid 750ml,Household,21,155.00,3255.00,55,4
+2026-02-02,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-02-03,P101,Basmati Rice 5kg,Grocery,29,350.00,10150.00,45,5
+2026-02-03,P102,Sunflower Oil 1L,Grocery,28,150.00,4200.00,85,4
+2026-02-03,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-02-03,P104,Whole Wheat Atta 10kg,Grocery,22,420.00,9240.00,30,6
+2026-02-03,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-02-03,P202,Fresh Milk 1L,Dairy & Bakery,61,64.00,3904.00,25,1
+2026-02-03,P301,Masala Noodles Pack,Snacks & Beverages,31,84.00,2604.00,390,3
+2026-02-03,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-02-03,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-02-03,P401,Detergent Powder 4kg,Household,16,490.00,7840.00,180,5
+2026-02-03,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-02-03,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-02-04,P101,Basmati Rice 5kg,Grocery,32,350.00,11200.00,45,5
+2026-02-04,P102,Sunflower Oil 1L,Grocery,26,150.00,3900.00,85,4
+2026-02-04,P103,Toor Dal 1kg,Grocery,23,165.00,3795.00,260,5
+2026-02-04,P104,Whole Wheat Atta 10kg,Grocery,21,420.00,8820.00,30,6
+2026-02-04,P201,Amul Butter 500g,Dairy & Bakery,24,275.00,6600.00,110,2
+2026-02-04,P202,Fresh Milk 1L,Dairy & Bakery,56,64.00,3584.00,25,1
+2026-02-04,P301,Masala Noodles Pack,Snacks & Beverages,40,84.00,3360.00,390,3
+2026-02-04,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-02-04,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-02-04,P401,Detergent Powder 4kg,Household,19,490.00,9310.00,180,5
+2026-02-04,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-02-04,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-02-05,P101,Basmati Rice 5kg,Grocery,30,350.00,10500.00,45,5
+2026-02-05,P102,Sunflower Oil 1L,Grocery,30,150.00,4500.00,85,4
+2026-02-05,P103,Toor Dal 1kg,Grocery,23,165.00,3795.00,260,5
+2026-02-05,P104,Whole Wheat Atta 10kg,Grocery,28,420.00,11760.00,30,6
+2026-02-05,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-02-05,P202,Fresh Milk 1L,Dairy & Bakery,61,64.00,3904.00,25,1
+2026-02-05,P301,Masala Noodles Pack,Snacks & Beverages,40,84.00,3360.00,390,3
+2026-02-05,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-02-05,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-02-05,P401,Detergent Powder 4kg,Household,14,490.00,6860.00,180,5
+2026-02-05,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-02-05,P501,Herbal Shampoo 650ml,Personal Care,17,380.00,6460.00,22,6
+2026-02-06,P101,Basmati Rice 5kg,Grocery,38,350.00,13300.00,45,5
+2026-02-06,P102,Sunflower Oil 1L,Grocery,34,150.00,5100.00,85,4
+2026-02-06,P103,Toor Dal 1kg,Grocery,22,165.00,3630.00,260,5
+2026-02-06,P104,Whole Wheat Atta 10kg,Grocery,25,420.00,10500.00,30,6
+2026-02-06,P201,Amul Butter 500g,Dairy & Bakery,25,275.00,6875.00,110,2
+2026-02-06,P202,Fresh Milk 1L,Dairy & Bakery,73,64.00,4672.00,25,1
+2026-02-06,P301,Masala Noodles Pack,Snacks & Beverages,34,84.00,2856.00,390,3
+2026-02-06,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-02-06,P303,Green Tea 100 Bags,Snacks & Beverages,8,240.00,1920.00,20,7
+2026-02-06,P401,Detergent Powder 4kg,Household,13,490.00,6370.00,180,5
+2026-02-06,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-02-06,P501,Herbal Shampoo 650ml,Personal Care,14,380.00,5320.00,22,6
+2026-02-07,P101,Basmati Rice 5kg,Grocery,45,350.00,15750.00,45,5
+2026-02-07,P102,Sunflower Oil 1L,Grocery,31,150.00,4650.00,85,4
+2026-02-07,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-02-07,P104,Whole Wheat Atta 10kg,Grocery,28,420.00,11760.00,30,6
+2026-02-07,P201,Amul Butter 500g,Dairy & Bakery,32,275.00,8800.00,110,2
+2026-02-07,P202,Fresh Milk 1L,Dairy & Bakery,67,64.00,4288.00,25,1
+2026-02-07,P301,Masala Noodles Pack,Snacks & Beverages,53,84.00,4452.00,390,3
+2026-02-07,P302,Instant Coffee 200g,Snacks & Beverages,15,320.00,4800.00,95,4
+2026-02-07,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-02-07,P401,Detergent Powder 4kg,Household,21,490.00,10290.00,180,5
+2026-02-07,P402,Dishwash Liquid 750ml,Household,24,155.00,3720.00,55,4
+2026-02-07,P501,Herbal Shampoo 650ml,Personal Care,21,380.00,7980.00,22,6
+2026-02-08,P101,Basmati Rice 5kg,Grocery,42,350.00,14700.00,45,5
+2026-02-08,P102,Sunflower Oil 1L,Grocery,30,150.00,4500.00,85,4
+2026-02-08,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-02-08,P104,Whole Wheat Atta 10kg,Grocery,29,420.00,12180.00,30,6
+2026-02-08,P201,Amul Butter 500g,Dairy & Bakery,32,275.00,8800.00,110,2
+2026-02-08,P202,Fresh Milk 1L,Dairy & Bakery,76,64.00,4864.00,25,1
+2026-02-08,P301,Masala Noodles Pack,Snacks & Beverages,48,84.00,4032.00,390,3
+2026-02-08,P302,Instant Coffee 200g,Snacks & Beverages,18,320.00,5760.00,95,4
+2026-02-08,P303,Green Tea 100 Bags,Snacks & Beverages,12,240.00,2880.00,20,7
+2026-02-08,P401,Detergent Powder 4kg,Household,21,490.00,10290.00,180,5
+2026-02-08,P402,Dishwash Liquid 750ml,Household,25,155.00,3875.00,55,4
+2026-02-08,P501,Herbal Shampoo 650ml,Personal Care,22,380.00,8360.00,22,6
+2026-02-09,P101,Basmati Rice 5kg,Grocery,30,350.00,10500.00,45,5
+2026-02-09,P102,Sunflower Oil 1L,Grocery,23,150.00,3450.00,85,4
+2026-02-09,P103,Toor Dal 1kg,Grocery,17,165.00,2805.00,260,5
+2026-02-09,P104,Whole Wheat Atta 10kg,Grocery,24,420.00,10080.00,30,6
+2026-02-09,P201,Amul Butter 500g,Dairy & Bakery,20,275.00,5500.00,110,2
+2026-02-09,P202,Fresh Milk 1L,Dairy & Bakery,56,64.00,3584.00,25,1
+2026-02-09,P301,Masala Noodles Pack,Snacks & Beverages,28,84.00,2352.00,390,3
+2026-02-09,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-02-09,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-02-09,P401,Detergent Powder 4kg,Household,14,490.00,6860.00,180,5
+2026-02-09,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-02-09,P501,Herbal Shampoo 650ml,Personal Care,12,380.00,4560.00,22,6
+2026-02-10,P101,Basmati Rice 5kg,Grocery,30,350.00,10500.00,45,5
+2026-02-10,P102,Sunflower Oil 1L,Grocery,24,150.00,3600.00,85,4
+2026-02-10,P103,Toor Dal 1kg,Grocery,17,165.00,2805.00,260,5
+2026-02-10,P104,Whole Wheat Atta 10kg,Grocery,25,420.00,10500.00,30,6
+2026-02-10,P201,Amul Butter 500g,Dairy & Bakery,25,275.00,6875.00,110,2
+2026-02-10,P202,Fresh Milk 1L,Dairy & Bakery,125,64.00,8000.00,25,1
+2026-02-10,P301,Masala Noodles Pack,Snacks & Beverages,29,84.00,2436.00,390,3
+2026-02-10,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-02-10,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-02-10,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-02-10,P402,Dishwash Liquid 750ml,Household,18,155.00,2790.00,55,4
+2026-02-10,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-02-11,P101,Basmati Rice 5kg,Grocery,29,350.00,10150.00,45,5
+2026-02-11,P102,Sunflower Oil 1L,Grocery,24,150.00,3600.00,85,4
+2026-02-11,P103,Toor Dal 1kg,Grocery,17,165.00,2805.00,260,5
+2026-02-11,P104,Whole Wheat Atta 10kg,Grocery,25,420.00,10500.00,30,6
+2026-02-11,P201,Amul Butter 500g,Dairy & Bakery,20,275.00,5500.00,110,2
+2026-02-11,P202,Fresh Milk 1L,Dairy & Bakery,55,64.00,3520.00,25,1
+2026-02-11,P301,Masala Noodles Pack,Snacks & Beverages,33,84.00,2772.00,390,3
+2026-02-11,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-02-11,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-02-11,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-02-11,P402,Dishwash Liquid 750ml,Household,16,155.00,2480.00,55,4
+2026-02-11,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-02-12,P101,Basmati Rice 5kg,Grocery,34,350.00,11900.00,45,5
+2026-02-12,P102,Sunflower Oil 1L,Grocery,24,150.00,3600.00,85,4
+2026-02-12,P103,Toor Dal 1kg,Grocery,21,165.00,3465.00,260,5
+2026-02-12,P104,Whole Wheat Atta 10kg,Grocery,24,420.00,10080.00,30,6
+2026-02-12,P201,Amul Butter 500g,Dairy & Bakery,24,275.00,6600.00,110,2
+2026-02-12,P202,Fresh Milk 1L,Dairy & Bakery,54,64.00,3456.00,25,1
+2026-02-12,P301,Masala Noodles Pack,Snacks & Beverages,35,84.00,2940.00,390,3
+2026-02-12,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-02-12,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-02-12,P401,Detergent Powder 4kg,Household,13,490.00,6370.00,180,5
+2026-02-12,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-02-12,P501,Herbal Shampoo 650ml,Personal Care,11,380.00,4180.00,22,6
+2026-02-13,P101,Basmati Rice 5kg,Grocery,34,350.00,11900.00,45,5
+2026-02-13,P102,Sunflower Oil 1L,Grocery,29,150.00,4350.00,85,4
+2026-02-13,P103,Toor Dal 1kg,Grocery,24,165.00,3960.00,260,5
+2026-02-13,P104,Whole Wheat Atta 10kg,Grocery,25,420.00,10500.00,30,6
+2026-02-13,P201,Amul Butter 500g,Dairy & Bakery,27,275.00,7425.00,110,2
+2026-02-13,P202,Fresh Milk 1L,Dairy & Bakery,60,64.00,3840.00,25,1
+2026-02-13,P301,Masala Noodles Pack,Snacks & Beverages,36,84.00,3024.00,390,3
+2026-02-13,P302,Instant Coffee 200g,Snacks & Beverages,11,320.00,3520.00,95,4
+2026-02-13,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-02-13,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-02-13,P402,Dishwash Liquid 750ml,Household,21,155.00,3255.00,55,4
+2026-02-13,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-02-14,P101,Basmati Rice 5kg,Grocery,41,350.00,14350.00,45,5
+2026-02-14,P102,Sunflower Oil 1L,Grocery,32,150.00,4800.00,85,4
+2026-02-14,P103,Toor Dal 1kg,Grocery,28,165.00,4620.00,260,5
+2026-02-14,P104,Whole Wheat Atta 10kg,Grocery,31,420.00,13020.00,30,6
+2026-02-14,P201,Amul Butter 500g,Dairy & Bakery,27,275.00,7425.00,110,2
+2026-02-14,P202,Fresh Milk 1L,Dairy & Bakery,69,64.00,4416.00,25,1
+2026-02-14,P301,Masala Noodles Pack,Snacks & Beverages,44,84.00,3696.00,390,3
+2026-02-14,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-02-14,P303,Green Tea 100 Bags,Snacks & Beverages,13,240.00,3120.00,20,7
+2026-02-14,P401,Detergent Powder 4kg,Household,22,490.00,10780.00,180,5
+2026-02-14,P402,Dishwash Liquid 750ml,Household,23,155.00,3565.00,55,4
+2026-02-14,P501,Herbal Shampoo 650ml,Personal Care,18,380.00,6840.00,22,6
+2026-02-15,P101,Basmati Rice 5kg,Grocery,42,350.00,14700.00,45,5
+2026-02-15,P102,Sunflower Oil 1L,Grocery,25,150.00,3750.00,85,4
+2026-02-15,P103,Toor Dal 1kg,Grocery,25,165.00,4125.00,260,5
+2026-02-15,P104,Whole Wheat Atta 10kg,Grocery,29,420.00,12180.00,30,6
+2026-02-15,P201,Amul Butter 500g,Dairy & Bakery,27,275.00,7425.00,110,2
+2026-02-15,P202,Fresh Milk 1L,Dairy & Bakery,77,64.00,4928.00,25,1
+2026-02-15,P301,Masala Noodles Pack,Snacks & Beverages,49,84.00,4116.00,390,3
+2026-02-15,P302,Instant Coffee 200g,Snacks & Beverages,15,320.00,4800.00,95,4
+2026-02-15,P303,Green Tea 100 Bags,Snacks & Beverages,12,240.00,2880.00,20,7
+2026-02-15,P401,Detergent Powder 4kg,Household,19,490.00,9310.00,180,5
+2026-02-15,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-02-15,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-02-16,P101,Basmati Rice 5kg,Grocery,32,350.00,11200.00,45,5
+2026-02-16,P102,Sunflower Oil 1L,Grocery,25,150.00,3750.00,85,4
+2026-02-16,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-02-16,P104,Whole Wheat Atta 10kg,Grocery,18,420.00,7560.00,30,6
+2026-02-16,P201,Amul Butter 500g,Dairy & Bakery,25,275.00,6875.00,110,2
+2026-02-16,P202,Fresh Milk 1L,Dairy & Bakery,61,64.00,3904.00,25,1
+2026-02-16,P301,Masala Noodles Pack,Snacks & Beverages,33,84.00,2772.00,390,3
+2026-02-16,P302,Instant Coffee 200g,Snacks & Beverages,9,320.00,2880.00,95,4
+2026-02-16,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-02-16,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-02-16,P402,Dishwash Liquid 750ml,Household,15,155.00,2325.00,55,4
+2026-02-16,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-02-17,P101,Basmati Rice 5kg,Grocery,31,350.00,10850.00,45,5
+2026-02-17,P102,Sunflower Oil 1L,Grocery,18,150.00,2700.00,85,4
+2026-02-17,P103,Toor Dal 1kg,Grocery,22,165.00,3630.00,260,5
+2026-02-17,P104,Whole Wheat Atta 10kg,Grocery,24,420.00,10080.00,30,6
+2026-02-17,P201,Amul Butter 500g,Dairy & Bakery,17,275.00,4675.00,110,2
+2026-02-17,P202,Fresh Milk 1L,Dairy & Bakery,41,64.00,2624.00,25,1
+2026-02-17,P301,Masala Noodles Pack,Snacks & Beverages,31,84.00,2604.00,390,3
+2026-02-17,P302,Instant Coffee 200g,Snacks & Beverages,9,320.00,2880.00,95,4
+2026-02-17,P303,Green Tea 100 Bags,Snacks & Beverages,8,240.00,1920.00,20,7
+2026-02-17,P401,Detergent Powder 4kg,Household,10,490.00,4900.00,180,5
+2026-02-17,P402,Dishwash Liquid 750ml,Household,16,155.00,2480.00,55,4
+2026-02-17,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-02-18,P101,Basmati Rice 5kg,Grocery,24,350.00,8400.00,45,5
+2026-02-18,P102,Sunflower Oil 1L,Grocery,21,150.00,3150.00,85,4
+2026-02-18,P103,Toor Dal 1kg,Grocery,14,165.00,2310.00,260,5
+2026-02-18,P104,Whole Wheat Atta 10kg,Grocery,21,420.00,8820.00,30,6
+2026-02-18,P201,Amul Butter 500g,Dairy & Bakery,19,275.00,5225.00,110,2
+2026-02-18,P202,Fresh Milk 1L,Dairy & Bakery,59,64.00,3776.00,25,1
+2026-02-18,P301,Masala Noodles Pack,Snacks & Beverages,32,84.00,2688.00,390,3
+2026-02-18,P302,Instant Coffee 200g,Snacks & Beverages,10,320.00,3200.00,95,4
+2026-02-18,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-02-18,P401,Detergent Powder 4kg,Household,13,490.00,6370.00,180,5
+2026-02-18,P402,Dishwash Liquid 750ml,Household,13,155.00,2015.00,55,4
+2026-02-18,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-02-19,P101,Basmati Rice 5kg,Grocery,26,350.00,9100.00,45,5
+2026-02-19,P102,Sunflower Oil 1L,Grocery,22,150.00,3300.00,85,4
+2026-02-19,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-02-19,P104,Whole Wheat Atta 10kg,Grocery,19,420.00,7980.00,30,6
+2026-02-19,P201,Amul Butter 500g,Dairy & Bakery,20,275.00,5500.00,110,2
+2026-02-19,P202,Fresh Milk 1L,Dairy & Bakery,58,64.00,3712.00,25,1
+2026-02-19,P301,Masala Noodles Pack,Snacks & Beverages,27,84.00,2268.00,390,3
+2026-02-19,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-02-19,P303,Green Tea 100 Bags,Snacks & Beverages,8,240.00,1920.00,20,7
+2026-02-19,P401,Detergent Powder 4kg,Household,12,490.00,5880.00,180,5
+2026-02-19,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-02-19,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-02-20,P101,Basmati Rice 5kg,Grocery,36,350.00,12600.00,45,5
+2026-02-20,P102,Sunflower Oil 1L,Grocery,27,150.00,4050.00,85,4
+2026-02-20,P103,Toor Dal 1kg,Grocery,16,165.00,2640.00,260,5
+2026-02-20,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-02-20,P201,Amul Butter 500g,Dairy & Bakery,21,275.00,5775.00,110,2
+2026-02-20,P202,Fresh Milk 1L,Dairy & Bakery,48,64.00,3072.00,25,1
+2026-02-20,P301,Masala Noodles Pack,Snacks & Beverages,29,84.00,2436.00,390,3
+2026-02-20,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-02-20,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-02-20,P401,Detergent Powder 4kg,Household,16,490.00,7840.00,180,5
+2026-02-20,P402,Dishwash Liquid 750ml,Household,18,155.00,2790.00,55,4
+2026-02-20,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-02-21,P101,Basmati Rice 5kg,Grocery,34,350.00,11900.00,45,5
+2026-02-21,P102,Sunflower Oil 1L,Grocery,28,150.00,4200.00,85,4
+2026-02-21,P103,Toor Dal 1kg,Grocery,21,165.00,3465.00,260,5
+2026-02-21,P104,Whole Wheat Atta 10kg,Grocery,26,420.00,10920.00,30,6
+2026-02-21,P201,Amul Butter 500g,Dairy & Bakery,26,275.00,7150.00,110,2
+2026-02-21,P202,Fresh Milk 1L,Dairy & Bakery,60,64.00,3840.00,25,1
+2026-02-21,P301,Masala Noodles Pack,Snacks & Beverages,41,84.00,3444.00,390,3
+2026-02-21,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-02-21,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-02-21,P401,Detergent Powder 4kg,Household,19,490.00,9310.00,180,5
+2026-02-21,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-02-21,P501,Herbal Shampoo 650ml,Personal Care,18,380.00,6840.00,22,6
+2026-02-22,P101,Basmati Rice 5kg,Grocery,31,350.00,10850.00,45,5
+2026-02-22,P102,Sunflower Oil 1L,Grocery,28,150.00,4200.00,85,4
+2026-02-22,P103,Toor Dal 1kg,Grocery,24,165.00,3960.00,260,5
+2026-02-22,P104,Whole Wheat Atta 10kg,Grocery,28,420.00,11760.00,30,6
+2026-02-22,P201,Amul Butter 500g,Dairy & Bakery,22,275.00,6050.00,110,2
+2026-02-22,P202,Fresh Milk 1L,Dairy & Bakery,66,64.00,4224.00,25,1
+2026-02-22,P301,Masala Noodles Pack,Snacks & Beverages,102,84.00,8568.00,390,3
+2026-02-22,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-02-22,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-02-22,P401,Detergent Powder 4kg,Household,19,490.00,9310.00,180,5
+2026-02-22,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-02-22,P501,Herbal Shampoo 650ml,Personal Care,18,380.00,6840.00,22,6
+2026-02-23,P101,Basmati Rice 5kg,Grocery,27,350.00,9450.00,45,5
+2026-02-23,P102,Sunflower Oil 1L,Grocery,22,150.00,3300.00,85,4
+2026-02-23,P103,Toor Dal 1kg,Grocery,15,165.00,2475.00,260,5
+2026-02-23,P104,Whole Wheat Atta 10kg,Grocery,19,420.00,7980.00,30,6
+2026-02-23,P201,Amul Butter 500g,Dairy & Bakery,22,275.00,6050.00,110,2
+2026-02-23,P202,Fresh Milk 1L,Dairy & Bakery,46,64.00,2944.00,25,1
+2026-02-23,P301,Masala Noodles Pack,Snacks & Beverages,30,84.00,2520.00,390,3
+2026-02-23,P302,Instant Coffee 200g,Snacks & Beverages,9,320.00,2880.00,95,4
+2026-02-23,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-02-23,P401,Detergent Powder 4kg,Household,12,490.00,5880.00,180,5
+2026-02-23,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-02-23,P501,Herbal Shampoo 650ml,Personal Care,11,380.00,4180.00,22,6
+2026-02-24,P101,Basmati Rice 5kg,Grocery,24,350.00,8400.00,45,5
+2026-02-24,P102,Sunflower Oil 1L,Grocery,22,150.00,3300.00,85,4
+2026-02-24,P103,Toor Dal 1kg,Grocery,17,165.00,2805.00,260,5
+2026-02-24,P104,Whole Wheat Atta 10kg,Grocery,20,420.00,8400.00,30,6
+2026-02-24,P201,Amul Butter 500g,Dairy & Bakery,22,275.00,6050.00,110,2
+2026-02-24,P202,Fresh Milk 1L,Dairy & Bakery,45,64.00,2880.00,25,1
+2026-02-24,P301,Masala Noodles Pack,Snacks & Beverages,32,84.00,2688.00,390,3
+2026-02-24,P302,Instant Coffee 200g,Snacks & Beverages,9,320.00,2880.00,95,4
+2026-02-24,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-02-24,P401,Detergent Powder 4kg,Household,14,490.00,6860.00,180,5
+2026-02-24,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-02-24,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-02-25,P101,Basmati Rice 5kg,Grocery,25,350.00,8750.00,45,5
+2026-02-25,P102,Sunflower Oil 1L,Grocery,21,150.00,3150.00,85,4
+2026-02-25,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-02-25,P104,Whole Wheat Atta 10kg,Grocery,20,420.00,8400.00,30,6
+2026-02-25,P201,Amul Butter 500g,Dairy & Bakery,20,275.00,5500.00,110,2
+2026-02-25,P202,Fresh Milk 1L,Dairy & Bakery,40,64.00,2560.00,25,1
+2026-02-25,P301,Masala Noodles Pack,Snacks & Beverages,32,84.00,2688.00,390,3
+2026-02-25,P302,Instant Coffee 200g,Snacks & Beverages,9,320.00,2880.00,95,4
+2026-02-25,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-02-25,P401,Detergent Powder 4kg,Household,13,490.00,6370.00,180,5
+2026-02-25,P402,Dishwash Liquid 750ml,Household,12,155.00,1860.00,55,4
+2026-02-25,P501,Herbal Shampoo 650ml,Personal Care,14,380.00,5320.00,22,6
+2026-02-26,P101,Basmati Rice 5kg,Grocery,34,350.00,11900.00,45,5
+2026-02-26,P102,Sunflower Oil 1L,Grocery,25,150.00,3750.00,85,4
+2026-02-26,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-02-26,P104,Whole Wheat Atta 10kg,Grocery,21,420.00,8820.00,30,6
+2026-02-26,P201,Amul Butter 500g,Dairy & Bakery,22,275.00,6050.00,110,2
+2026-02-26,P202,Fresh Milk 1L,Dairy & Bakery,42,64.00,2688.00,25,1
+2026-02-26,P301,Masala Noodles Pack,Snacks & Beverages,37,84.00,3108.00,390,3
+2026-02-26,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-02-26,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-02-26,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-02-26,P402,Dishwash Liquid 750ml,Household,19,155.00,2945.00,55,4
+2026-02-26,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-02-27,P101,Basmati Rice 5kg,Grocery,41,350.00,14350.00,45,5
+2026-02-27,P102,Sunflower Oil 1L,Grocery,30,150.00,4500.00,85,4
+2026-02-27,P103,Toor Dal 1kg,Grocery,22,165.00,3630.00,260,5
+2026-02-27,P104,Whole Wheat Atta 10kg,Grocery,26,420.00,10920.00,30,6
+2026-02-27,P201,Amul Butter 500g,Dairy & Bakery,27,275.00,7425.00,110,2
+2026-02-27,P202,Fresh Milk 1L,Dairy & Bakery,75,64.00,4800.00,25,1
+2026-02-27,P301,Masala Noodles Pack,Snacks & Beverages,42,84.00,3528.00,390,3
+2026-02-27,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-02-27,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-02-27,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-02-27,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-02-27,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-02-28,P101,Basmati Rice 5kg,Grocery,41,350.00,14350.00,45,5
+2026-02-28,P102,Sunflower Oil 1L,Grocery,30,150.00,4500.00,85,4
+2026-02-28,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-02-28,P104,Whole Wheat Atta 10kg,Grocery,34,420.00,14280.00,30,6
+2026-02-28,P201,Amul Butter 500g,Dairy & Bakery,29,275.00,7975.00,110,2
+2026-02-28,P202,Fresh Milk 1L,Dairy & Bakery,69,64.00,4416.00,25,1
+2026-02-28,P301,Masala Noodles Pack,Snacks & Beverages,52,84.00,4368.00,390,3
+2026-02-28,P302,Instant Coffee 200g,Snacks & Beverages,16,320.00,5120.00,95,4
+2026-02-28,P303,Green Tea 100 Bags,Snacks & Beverages,14,240.00,3360.00,20,7
+2026-02-28,P401,Detergent Powder 4kg,Household,24,490.00,11760.00,180,5
+2026-02-28,P402,Dishwash Liquid 750ml,Household,26,155.00,4030.00,55,4
+2026-02-28,P501,Herbal Shampoo 650ml,Personal Care,19,380.00,7220.00,22,6
+2026-03-01,P101,Basmati Rice 5kg,Grocery,45,350.00,15750.00,45,5
+2026-03-01,P102,Sunflower Oil 1L,Grocery,38,150.00,5700.00,85,4
+2026-03-01,P103,Toor Dal 1kg,Grocery,27,165.00,4455.00,260,5
+2026-03-01,P104,Whole Wheat Atta 10kg,Grocery,30,420.00,12600.00,30,6
+2026-03-01,P201,Amul Butter 500g,Dairy & Bakery,35,275.00,9625.00,110,2
+2026-03-01,P202,Fresh Milk 1L,Dairy & Bakery,78,64.00,4992.00,25,1
+2026-03-01,P301,Masala Noodles Pack,Snacks & Beverages,51,84.00,4284.00,390,3
+2026-03-01,P302,Instant Coffee 200g,Snacks & Beverages,17,320.00,5440.00,95,4
+2026-03-01,P303,Green Tea 100 Bags,Snacks & Beverages,15,240.00,3600.00,20,7
+2026-03-01,P401,Detergent Powder 4kg,Household,23,490.00,11270.00,180,5
+2026-03-01,P402,Dishwash Liquid 750ml,Household,26,155.00,4030.00,55,4
+2026-03-01,P501,Herbal Shampoo 650ml,Personal Care,22,380.00,8360.00,22,6
+2026-03-02,P101,Basmati Rice 5kg,Grocery,41,350.00,14350.00,45,5
+2026-03-02,P102,Sunflower Oil 1L,Grocery,31,150.00,4650.00,85,4
+2026-03-02,P103,Toor Dal 1kg,Grocery,23,165.00,3795.00,260,5
+2026-03-02,P104,Whole Wheat Atta 10kg,Grocery,22,420.00,9240.00,30,6
+2026-03-02,P201,Amul Butter 500g,Dairy & Bakery,33,275.00,9075.00,110,2
+2026-03-02,P202,Fresh Milk 1L,Dairy & Bakery,53,64.00,3392.00,25,1
+2026-03-02,P301,Masala Noodles Pack,Snacks & Beverages,37,84.00,3108.00,390,3
+2026-03-02,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-03-02,P303,Green Tea 100 Bags,Snacks & Beverages,13,240.00,3120.00,20,7
+2026-03-02,P401,Detergent Powder 4kg,Household,17,490.00,8330.00,180,5
+2026-03-02,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-03-02,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-03-03,P101,Basmati Rice 5kg,Grocery,36,350.00,12600.00,45,5
+2026-03-03,P102,Sunflower Oil 1L,Grocery,27,150.00,4050.00,85,4
+2026-03-03,P103,Toor Dal 1kg,Grocery,19,165.00,3135.00,260,5
+2026-03-03,P104,Whole Wheat Atta 10kg,Grocery,24,420.00,10080.00,30,6
+2026-03-03,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-03-03,P202,Fresh Milk 1L,Dairy & Bakery,61,64.00,3904.00,25,1
+2026-03-03,P301,Masala Noodles Pack,Snacks & Beverages,37,84.00,3108.00,390,3
+2026-03-03,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-03-03,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-03-03,P401,Detergent Powder 4kg,Household,14,490.00,6860.00,180,5
+2026-03-03,P402,Dishwash Liquid 750ml,Household,19,155.00,2945.00,55,4
+2026-03-03,P501,Herbal Shampoo 650ml,Personal Care,18,380.00,6840.00,22,6
+2026-03-04,P101,Basmati Rice 5kg,Grocery,34,350.00,11900.00,45,5
+2026-03-04,P102,Sunflower Oil 1L,Grocery,34,150.00,5100.00,85,4
+2026-03-04,P103,Toor Dal 1kg,Grocery,23,165.00,3795.00,260,5
+2026-03-04,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-03-04,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-03-04,P202,Fresh Milk 1L,Dairy & Bakery,63,64.00,4032.00,25,1
+2026-03-04,P301,Masala Noodles Pack,Snacks & Beverages,35,84.00,2940.00,390,3
+2026-03-04,P302,Instant Coffee 200g,Snacks & Beverages,17,320.00,5440.00,95,4
+2026-03-04,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-03-04,P401,Detergent Powder 4kg,Household,19,490.00,9310.00,180,5
+2026-03-04,P402,Dishwash Liquid 750ml,Household,23,155.00,3565.00,55,4
+2026-03-04,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-03-05,P101,Basmati Rice 5kg,Grocery,3,350.00,1050.00,45,5
+2026-03-05,P102,Sunflower Oil 1L,Grocery,28,150.00,4200.00,85,4
+2026-03-05,P103,Toor Dal 1kg,Grocery,23,165.00,3795.00,260,5
+2026-03-05,P104,Whole Wheat Atta 10kg,Grocery,28,420.00,11760.00,30,6
+2026-03-05,P201,Amul Butter 500g,Dairy & Bakery,25,275.00,6875.00,110,2
+2026-03-05,P202,Fresh Milk 1L,Dairy & Bakery,55,64.00,3520.00,25,1
+2026-03-05,P301,Masala Noodles Pack,Snacks & Beverages,41,84.00,3444.00,390,3
+2026-03-05,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-03-05,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-03-05,P401,Detergent Powder 4kg,Household,16,490.00,7840.00,180,5
+2026-03-05,P402,Dishwash Liquid 750ml,Household,18,155.00,2790.00,55,4
+2026-03-05,P501,Herbal Shampoo 650ml,Personal Care,18,380.00,6840.00,22,6
+2026-03-06,P101,Basmati Rice 5kg,Grocery,43,350.00,15050.00,45,5
+2026-03-06,P102,Sunflower Oil 1L,Grocery,34,150.00,5100.00,85,4
+2026-03-06,P103,Toor Dal 1kg,Grocery,22,165.00,3630.00,260,5
+2026-03-06,P104,Whole Wheat Atta 10kg,Grocery,26,420.00,10920.00,30,6
+2026-03-06,P201,Amul Butter 500g,Dairy & Bakery,28,275.00,7700.00,110,2
+2026-03-06,P202,Fresh Milk 1L,Dairy & Bakery,71,64.00,4544.00,25,1
+2026-03-06,P301,Masala Noodles Pack,Snacks & Beverages,40,84.00,3360.00,390,3
+2026-03-06,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-03-06,P303,Green Tea 100 Bags,Snacks & Beverages,14,240.00,3360.00,20,7
+2026-03-06,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-03-06,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-03-06,P501,Herbal Shampoo 650ml,Personal Care,17,380.00,6460.00,22,6
+2026-03-07,P101,Basmati Rice 5kg,Grocery,46,350.00,16100.00,45,5
+2026-03-07,P102,Sunflower Oil 1L,Grocery,32,150.00,4800.00,85,4
+2026-03-07,P103,Toor Dal 1kg,Grocery,27,165.00,4455.00,260,5
+2026-03-07,P104,Whole Wheat Atta 10kg,Grocery,30,420.00,12600.00,30,6
+2026-03-07,P201,Amul Butter 500g,Dairy & Bakery,30,275.00,8250.00,110,2
+2026-03-07,P202,Fresh Milk 1L,Dairy & Bakery,88,64.00,5632.00,25,1
+2026-03-07,P301,Masala Noodles Pack,Snacks & Beverages,53,84.00,4452.00,390,3
+2026-03-07,P302,Instant Coffee 200g,Snacks & Beverages,16,320.00,5120.00,95,4
+2026-03-07,P303,Green Tea 100 Bags,Snacks & Beverages,12,240.00,2880.00,20,7
+2026-03-07,P401,Detergent Powder 4kg,Household,21,490.00,10290.00,180,5
+2026-03-07,P402,Dishwash Liquid 750ml,Household,27,155.00,4185.00,55,4
+2026-03-07,P501,Herbal Shampoo 650ml,Personal Care,20,380.00,7600.00,22,6
+2026-03-08,P101,Basmati Rice 5kg,Grocery,49,350.00,17150.00,45,5
+2026-03-08,P102,Sunflower Oil 1L,Grocery,31,150.00,4650.00,85,4
+2026-03-08,P103,Toor Dal 1kg,Grocery,27,165.00,4455.00,260,5
+2026-03-08,P104,Whole Wheat Atta 10kg,Grocery,37,420.00,15540.00,30,6
+2026-03-08,P201,Amul Butter 500g,Dairy & Bakery,26,275.00,7150.00,110,2
+2026-03-08,P202,Fresh Milk 1L,Dairy & Bakery,84,64.00,5376.00,25,1
+2026-03-08,P301,Masala Noodles Pack,Snacks & Beverages,43,84.00,3612.00,390,3
+2026-03-08,P302,Instant Coffee 200g,Snacks & Beverages,16,320.00,5120.00,95,4
+2026-03-08,P303,Green Tea 100 Bags,Snacks & Beverages,13,240.00,3120.00,20,7
+2026-03-08,P401,Detergent Powder 4kg,Household,23,490.00,11270.00,180,5
+2026-03-08,P402,Dishwash Liquid 750ml,Household,19,155.00,2945.00,55,4
+2026-03-08,P501,Herbal Shampoo 650ml,Personal Care,18,380.00,6840.00,22,6
+2026-03-09,P101,Basmati Rice 5kg,Grocery,31,350.00,10850.00,45,5
+2026-03-09,P102,Sunflower Oil 1L,Grocery,26,150.00,3900.00,85,4
+2026-03-09,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-03-09,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-03-09,P201,Amul Butter 500g,Dairy & Bakery,20,275.00,5500.00,110,2
+2026-03-09,P202,Fresh Milk 1L,Dairy & Bakery,54,64.00,3456.00,25,1
+2026-03-09,P301,Masala Noodles Pack,Snacks & Beverages,33,84.00,2772.00,390,3
+2026-03-09,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-03-09,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-03-09,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-03-09,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-03-09,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-03-10,P101,Basmati Rice 5kg,Grocery,33,350.00,11550.00,45,5
+2026-03-10,P102,Sunflower Oil 1L,Grocery,25,150.00,3750.00,85,4
+2026-03-10,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-03-10,P104,Whole Wheat Atta 10kg,Grocery,20,420.00,8400.00,30,6
+2026-03-10,P201,Amul Butter 500g,Dairy & Bakery,24,275.00,6600.00,110,2
+2026-03-10,P202,Fresh Milk 1L,Dairy & Bakery,52,64.00,3328.00,25,1
+2026-03-10,P301,Masala Noodles Pack,Snacks & Beverages,33,84.00,2772.00,390,3
+2026-03-10,P302,Instant Coffee 200g,Snacks & Beverages,10,320.00,3200.00,95,4
+2026-03-10,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-03-10,P401,Detergent Powder 4kg,Household,16,490.00,7840.00,180,5
+2026-03-10,P402,Dishwash Liquid 750ml,Household,21,155.00,3255.00,55,4
+2026-03-10,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-03-11,P101,Basmati Rice 5kg,Grocery,27,350.00,9450.00,45,5
+2026-03-11,P102,Sunflower Oil 1L,Grocery,23,150.00,3450.00,85,4
+2026-03-11,P103,Toor Dal 1kg,Grocery,22,165.00,3630.00,260,5
+2026-03-11,P104,Whole Wheat Atta 10kg,Grocery,22,420.00,9240.00,30,6
+2026-03-11,P201,Amul Butter 500g,Dairy & Bakery,20,275.00,5500.00,110,2
+2026-03-11,P202,Fresh Milk 1L,Dairy & Bakery,56,64.00,3584.00,25,1
+2026-03-11,P301,Masala Noodles Pack,Snacks & Beverages,36,84.00,3024.00,390,3
+2026-03-11,P302,Instant Coffee 200g,Snacks & Beverages,11,320.00,3520.00,95,4
+2026-03-11,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-03-11,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-03-11,P402,Dishwash Liquid 750ml,Household,14,155.00,2170.00,55,4
+2026-03-11,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6
+2026-03-12,P101,Basmati Rice 5kg,Grocery,30,350.00,10500.00,45,5
+2026-03-12,P102,Sunflower Oil 1L,Grocery,29,150.00,4350.00,85,4
+2026-03-12,P103,Toor Dal 1kg,Grocery,17,165.00,2805.00,260,5
+2026-03-12,P104,Whole Wheat Atta 10kg,Grocery,20,420.00,8400.00,30,6
+2026-03-12,P201,Amul Butter 500g,Dairy & Bakery,26,275.00,7150.00,110,2
+2026-03-12,P202,Fresh Milk 1L,Dairy & Bakery,47,64.00,3008.00,25,1
+2026-03-12,P301,Masala Noodles Pack,Snacks & Beverages,34,84.00,2856.00,390,3
+2026-03-12,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-03-12,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-03-12,P401,Detergent Powder 4kg,Household,13,490.00,6370.00,180,5
+2026-03-12,P402,Dishwash Liquid 750ml,Household,19,155.00,2945.00,55,4
+2026-03-12,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-03-13,P101,Basmati Rice 5kg,Grocery,42,350.00,14700.00,45,5
+2026-03-13,P102,Sunflower Oil 1L,Grocery,31,150.00,4650.00,85,4
+2026-03-13,P103,Toor Dal 1kg,Grocery,30,165.00,4950.00,260,5
+2026-03-13,P104,Whole Wheat Atta 10kg,Grocery,24,420.00,10080.00,30,6
+2026-03-13,P201,Amul Butter 500g,Dairy & Bakery,26,275.00,7150.00,110,2
+2026-03-13,P202,Fresh Milk 1L,Dairy & Bakery,59,64.00,3776.00,25,1
+2026-03-13,P301,Masala Noodles Pack,Snacks & Beverages,47,84.00,3948.00,390,3
+2026-03-13,P302,Instant Coffee 200g,Snacks & Beverages,15,320.00,4800.00,95,4
+2026-03-13,P303,Green Tea 100 Bags,Snacks & Beverages,12,240.00,2880.00,20,7
+2026-03-13,P401,Detergent Powder 4kg,Household,1,490.00,490.00,180,5
+2026-03-13,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-03-13,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-03-14,P101,Basmati Rice 5kg,Grocery,49,350.00,17150.00,45,5
+2026-03-14,P102,Sunflower Oil 1L,Grocery,36,150.00,5400.00,85,4
+2026-03-14,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-03-14,P104,Whole Wheat Atta 10kg,Grocery,34,420.00,14280.00,30,6
+2026-03-14,P201,Amul Butter 500g,Dairy & Bakery,32,275.00,8800.00,110,2
+2026-03-14,P202,Fresh Milk 1L,Dairy & Bakery,82,64.00,5248.00,25,1
+2026-03-14,P301,Masala Noodles Pack,Snacks & Beverages,43,84.00,3612.00,390,3
+2026-03-14,P302,Instant Coffee 200g,Snacks & Beverages,15,320.00,4800.00,95,4
+2026-03-14,P303,Green Tea 100 Bags,Snacks & Beverages,13,240.00,3120.00,20,7
+2026-03-14,P401,Detergent Powder 4kg,Household,22,490.00,10780.00,180,5
+2026-03-14,P402,Dishwash Liquid 750ml,Household,27,155.00,4185.00,55,4
+2026-03-14,P501,Herbal Shampoo 650ml,Personal Care,19,380.00,7220.00,22,6
+2026-03-15,P101,Basmati Rice 5kg,Grocery,44,350.00,15400.00,45,5
+2026-03-15,P102,Sunflower Oil 1L,Grocery,40,150.00,6000.00,85,4
+2026-03-15,P103,Toor Dal 1kg,Grocery,28,165.00,4620.00,260,5
+2026-03-15,P104,Whole Wheat Atta 10kg,Grocery,34,420.00,14280.00,30,6
+2026-03-15,P201,Amul Butter 500g,Dairy & Bakery,30,275.00,8250.00,110,2
+2026-03-15,P202,Fresh Milk 1L,Dairy & Bakery,80,64.00,5120.00,25,1
+2026-03-15,P301,Masala Noodles Pack,Snacks & Beverages,56,84.00,4704.00,390,3
+2026-03-15,P302,Instant Coffee 200g,Snacks & Beverages,16,320.00,5120.00,95,4
+2026-03-15,P303,Green Tea 100 Bags,Snacks & Beverages,15,240.00,3600.00,20,7
+2026-03-15,P401,Detergent Powder 4kg,Household,20,490.00,9800.00,180,5
+2026-03-15,P402,Dishwash Liquid 750ml,Household,26,155.00,4030.00,55,4
+2026-03-15,P501,Herbal Shampoo 650ml,Personal Care,22,380.00,8360.00,22,6
+2026-03-16,P101,Basmati Rice 5kg,Grocery,29,350.00,10150.00,45,5
+2026-03-16,P102,Sunflower Oil 1L,Grocery,27,150.00,4050.00,85,4
+2026-03-16,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-03-16,P104,Whole Wheat Atta 10kg,Grocery,21,420.00,8820.00,30,6
+2026-03-16,P201,Amul Butter 500g,Dairy & Bakery,22,275.00,6050.00,110,2
+2026-03-16,P202,Fresh Milk 1L,Dairy & Bakery,65,64.00,4160.00,25,1
+2026-03-16,P301,Masala Noodles Pack,Snacks & Beverages,36,84.00,3024.00,390,3
+2026-03-16,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-03-16,P303,Green Tea 100 Bags,Snacks & Beverages,8,240.00,1920.00,20,7
+2026-03-16,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-03-16,P402,Dishwash Liquid 750ml,Household,16,155.00,2480.00,55,4
+2026-03-16,P501,Herbal Shampoo 650ml,Personal Care,14,380.00,5320.00,22,6
+2026-03-17,P101,Basmati Rice 5kg,Grocery,33,350.00,11550.00,45,5
+2026-03-17,P102,Sunflower Oil 1L,Grocery,24,150.00,3600.00,85,4
+2026-03-17,P103,Toor Dal 1kg,Grocery,22,165.00,3630.00,260,5
+2026-03-17,P104,Whole Wheat Atta 10kg,Grocery,22,420.00,9240.00,30,6
+2026-03-17,P201,Amul Butter 500g,Dairy & Bakery,21,275.00,5775.00,110,2
+2026-03-17,P202,Fresh Milk 1L,Dairy & Bakery,61,64.00,3904.00,25,1
+2026-03-17,P301,Masala Noodles Pack,Snacks & Beverages,32,84.00,2688.00,390,3
+2026-03-17,P302,Instant Coffee 200g,Snacks & Beverages,9,320.00,2880.00,95,4
+2026-03-17,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-03-17,P401,Detergent Powder 4kg,Household,16,490.00,7840.00,180,5
+2026-03-17,P402,Dishwash Liquid 750ml,Household,13,155.00,2015.00,55,4
+2026-03-17,P501,Herbal Shampoo 650ml,Personal Care,14,380.00,5320.00,22,6
+2026-03-18,P101,Basmati Rice 5kg,Grocery,29,350.00,10150.00,45,5
+2026-03-18,P102,Sunflower Oil 1L,Grocery,28,150.00,4200.00,85,4
+2026-03-18,P103,Toor Dal 1kg,Grocery,17,165.00,2805.00,260,5
+2026-03-18,P104,Whole Wheat Atta 10kg,Grocery,21,420.00,8820.00,30,6
+2026-03-18,P201,Amul Butter 500g,Dairy & Bakery,19,275.00,5225.00,110,2
+2026-03-18,P202,Fresh Milk 1L,Dairy & Bakery,46,64.00,2944.00,25,1
+2026-03-18,P301,Masala Noodles Pack,Snacks & Beverages,31,84.00,2604.00,390,3
+2026-03-18,P302,Instant Coffee 200g,Snacks & Beverages,9,320.00,2880.00,95,4
+2026-03-18,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-03-18,P401,Detergent Powder 4kg,Household,12,490.00,5880.00,180,5
+2026-03-18,P402,Dishwash Liquid 750ml,Household,14,155.00,2170.00,55,4
+2026-03-18,P501,Herbal Shampoo 650ml,Personal Care,12,380.00,4560.00,22,6
+2026-03-19,P101,Basmati Rice 5kg,Grocery,28,350.00,9800.00,45,5
+2026-03-19,P102,Sunflower Oil 1L,Grocery,21,150.00,3150.00,85,4
+2026-03-19,P103,Toor Dal 1kg,Grocery,15,165.00,2475.00,260,5
+2026-03-19,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-03-19,P201,Amul Butter 500g,Dairy & Bakery,21,275.00,5775.00,110,2
+2026-03-19,P202,Fresh Milk 1L,Dairy & Bakery,49,64.00,3136.00,25,1
+2026-03-19,P301,Masala Noodles Pack,Snacks & Beverages,32,84.00,2688.00,390,3
+2026-03-19,P302,Instant Coffee 200g,Snacks & Beverages,13,320.00,4160.00,95,4
+2026-03-19,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-03-19,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-03-19,P402,Dishwash Liquid 750ml,Household,12,155.00,1860.00,55,4
+2026-03-19,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-03-20,P101,Basmati Rice 5kg,Grocery,28,350.00,9800.00,45,5
+2026-03-20,P102,Sunflower Oil 1L,Grocery,26,150.00,3900.00,85,4
+2026-03-20,P103,Toor Dal 1kg,Grocery,22,165.00,3630.00,260,5
+2026-03-20,P104,Whole Wheat Atta 10kg,Grocery,24,420.00,10080.00,30,6
+2026-03-20,P201,Amul Butter 500g,Dairy & Bakery,25,275.00,6875.00,110,2
+2026-03-20,P202,Fresh Milk 1L,Dairy & Bakery,54,64.00,3456.00,25,1
+2026-03-20,P301,Masala Noodles Pack,Snacks & Beverages,41,84.00,3444.00,390,3
+2026-03-20,P302,Instant Coffee 200g,Snacks & Beverages,10,320.00,3200.00,95,4
+2026-03-20,P303,Green Tea 100 Bags,Snacks & Beverages,10,240.00,2400.00,20,7
+2026-03-20,P401,Detergent Powder 4kg,Household,17,490.00,8330.00,180,5
+2026-03-20,P402,Dishwash Liquid 750ml,Household,21,155.00,3255.00,55,4
+2026-03-20,P501,Herbal Shampoo 650ml,Personal Care,43,380.00,16340.00,22,6
+2026-03-21,P101,Basmati Rice 5kg,Grocery,46,350.00,16100.00,45,5
+2026-03-21,P102,Sunflower Oil 1L,Grocery,30,150.00,4500.00,85,4
+2026-03-21,P103,Toor Dal 1kg,Grocery,23,165.00,3795.00,260,5
+2026-03-21,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-03-21,P201,Amul Butter 500g,Dairy & Bakery,32,275.00,8800.00,110,2
+2026-03-21,P202,Fresh Milk 1L,Dairy & Bakery,67,64.00,4288.00,25,1
+2026-03-21,P301,Masala Noodles Pack,Snacks & Beverages,40,84.00,3360.00,390,3
+2026-03-21,P302,Instant Coffee 200g,Snacks & Beverages,17,320.00,5440.00,95,4
+2026-03-21,P303,Green Tea 100 Bags,Snacks & Beverages,14,240.00,3360.00,20,7
+2026-03-21,P401,Detergent Powder 4kg,Household,20,490.00,9800.00,180,5
+2026-03-21,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-03-21,P501,Herbal Shampoo 650ml,Personal Care,19,380.00,7220.00,22,6
+2026-03-22,P101,Basmati Rice 5kg,Grocery,38,350.00,13300.00,45,5
+2026-03-22,P102,Sunflower Oil 1L,Grocery,28,150.00,4200.00,85,4
+2026-03-22,P103,Toor Dal 1kg,Grocery,26,165.00,4290.00,260,5
+2026-03-22,P104,Whole Wheat Atta 10kg,Grocery,24,420.00,10080.00,30,6
+2026-03-22,P201,Amul Butter 500g,Dairy & Bakery,29,275.00,7975.00,110,2
+2026-03-22,P202,Fresh Milk 1L,Dairy & Bakery,71,64.00,4544.00,25,1
+2026-03-22,P301,Masala Noodles Pack,Snacks & Beverages,52,84.00,4368.00,390,3
+2026-03-22,P302,Instant Coffee 200g,Snacks & Beverages,15,320.00,4800.00,95,4
+2026-03-22,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-03-22,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-03-22,P402,Dishwash Liquid 750ml,Household,23,155.00,3565.00,55,4
+2026-03-22,P501,Herbal Shampoo 650ml,Personal Care,19,380.00,7220.00,22,6
+2026-03-23,P101,Basmati Rice 5kg,Grocery,32,350.00,11200.00,45,5
+2026-03-23,P102,Sunflower Oil 1L,Grocery,17,150.00,2550.00,85,4
+2026-03-23,P103,Toor Dal 1kg,Grocery,17,165.00,2805.00,260,5
+2026-03-23,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-03-23,P201,Amul Butter 500g,Dairy & Bakery,24,275.00,6600.00,110,2
+2026-03-23,P202,Fresh Milk 1L,Dairy & Bakery,60,64.00,3840.00,25,1
+2026-03-23,P301,Masala Noodles Pack,Snacks & Beverages,30,84.00,2520.00,390,3
+2026-03-23,P302,Instant Coffee 200g,Snacks & Beverages,12,320.00,3840.00,95,4
+2026-03-23,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-03-23,P401,Detergent Powder 4kg,Household,16,490.00,7840.00,180,5
+2026-03-23,P402,Dishwash Liquid 750ml,Household,18,155.00,2790.00,55,4
+2026-03-23,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-03-24,P101,Basmati Rice 5kg,Grocery,26,350.00,9100.00,45,5
+2026-03-24,P102,Sunflower Oil 1L,Grocery,19,150.00,2850.00,85,4
+2026-03-24,P103,Toor Dal 1kg,Grocery,19,165.00,3135.00,260,5
+2026-03-24,P104,Whole Wheat Atta 10kg,Grocery,20,420.00,8400.00,30,6
+2026-03-24,P201,Amul Butter 500g,Dairy & Bakery,20,275.00,5500.00,110,2
+2026-03-24,P202,Fresh Milk 1L,Dairy & Bakery,46,64.00,2944.00,25,1
+2026-03-24,P301,Masala Noodles Pack,Snacks & Beverages,30,84.00,2520.00,390,3
+2026-03-24,P302,Instant Coffee 200g,Snacks & Beverages,11,320.00,3520.00,95,4
+2026-03-24,P303,Green Tea 100 Bags,Snacks & Beverages,7,240.00,1680.00,20,7
+2026-03-24,P401,Detergent Powder 4kg,Household,14,490.00,6860.00,180,5
+2026-03-24,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-03-24,P501,Herbal Shampoo 650ml,Personal Care,13,380.00,4940.00,22,6
+2026-03-25,P101,Basmati Rice 5kg,Grocery,27,350.00,9450.00,45,5
+2026-03-25,P102,Sunflower Oil 1L,Grocery,24,150.00,3600.00,85,4
+2026-03-25,P103,Toor Dal 1kg,Grocery,21,165.00,3465.00,260,5
+2026-03-25,P104,Whole Wheat Atta 10kg,Grocery,20,420.00,8400.00,30,6
+2026-03-25,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-03-25,P202,Fresh Milk 1L,Dairy & Bakery,55,64.00,3520.00,25,1
+2026-03-25,P301,Masala Noodles Pack,Snacks & Beverages,22,84.00,1848.00,390,3
+2026-03-25,P302,Instant Coffee 200g,Snacks & Beverages,9,320.00,2880.00,95,4
+2026-03-25,P303,Green Tea 100 Bags,Snacks & Beverages,8,240.00,1920.00,20,7
+2026-03-25,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-03-25,P402,Dishwash Liquid 750ml,Household,17,155.00,2635.00,55,4
+2026-03-25,P501,Herbal Shampoo 650ml,Personal Care,14,380.00,5320.00,22,6
+2026-03-26,P101,Basmati Rice 5kg,Grocery,35,350.00,12250.00,45,5
+2026-03-26,P102,Sunflower Oil 1L,Grocery,23,150.00,3450.00,85,4
+2026-03-26,P103,Toor Dal 1kg,Grocery,18,165.00,2970.00,260,5
+2026-03-26,P104,Whole Wheat Atta 10kg,Grocery,22,420.00,9240.00,30,6
+2026-03-26,P201,Amul Butter 500g,Dairy & Bakery,23,275.00,6325.00,110,2
+2026-03-26,P202,Fresh Milk 1L,Dairy & Bakery,57,64.00,3648.00,25,1
+2026-03-26,P301,Masala Noodles Pack,Snacks & Beverages,38,84.00,3192.00,390,3
+2026-03-26,P302,Instant Coffee 200g,Snacks & Beverages,11,320.00,3520.00,95,4
+2026-03-26,P303,Green Tea 100 Bags,Snacks & Beverages,11,240.00,2640.00,20,7
+2026-03-26,P401,Detergent Powder 4kg,Household,18,490.00,8820.00,180,5
+2026-03-26,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-03-26,P501,Herbal Shampoo 650ml,Personal Care,17,380.00,6460.00,22,6
+2026-03-27,P101,Basmati Rice 5kg,Grocery,40,350.00,14000.00,45,5
+2026-03-27,P102,Sunflower Oil 1L,Grocery,32,150.00,4800.00,85,4
+2026-03-27,P103,Toor Dal 1kg,Grocery,25,165.00,4125.00,260,5
+2026-03-27,P104,Whole Wheat Atta 10kg,Grocery,27,420.00,11340.00,30,6
+2026-03-27,P201,Amul Butter 500g,Dairy & Bakery,30,275.00,8250.00,110,2
+2026-03-27,P202,Fresh Milk 1L,Dairy & Bakery,78,64.00,4992.00,25,1
+2026-03-27,P301,Masala Noodles Pack,Snacks & Beverages,51,84.00,4284.00,390,3
+2026-03-27,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-03-27,P303,Green Tea 100 Bags,Snacks & Beverages,12,240.00,2880.00,20,7
+2026-03-27,P401,Detergent Powder 4kg,Household,20,490.00,9800.00,180,5
+2026-03-27,P402,Dishwash Liquid 750ml,Household,22,155.00,3410.00,55,4
+2026-03-27,P501,Herbal Shampoo 650ml,Personal Care,19,380.00,7220.00,22,6
+2026-03-28,P101,Basmati Rice 5kg,Grocery,47,350.00,16450.00,45,5
+2026-03-28,P102,Sunflower Oil 1L,Grocery,36,150.00,5400.00,85,4
+2026-03-28,P103,Toor Dal 1kg,Grocery,32,165.00,5280.00,260,5
+2026-03-28,P104,Whole Wheat Atta 10kg,Grocery,35,420.00,14700.00,30,6
+2026-03-28,P201,Amul Butter 500g,Dairy & Bakery,32,275.00,8800.00,110,2
+2026-03-28,P202,Fresh Milk 1L,Dairy & Bakery,86,64.00,5504.00,25,1
+2026-03-28,P301,Masala Noodles Pack,Snacks & Beverages,52,84.00,4368.00,390,3
+2026-03-28,P302,Instant Coffee 200g,Snacks & Beverages,17,320.00,5440.00,95,4
+2026-03-28,P303,Green Tea 100 Bags,Snacks & Beverages,14,240.00,3360.00,20,7
+2026-03-28,P401,Detergent Powder 4kg,Household,20,490.00,9800.00,180,5
+2026-03-28,P402,Dishwash Liquid 750ml,Household,26,155.00,4030.00,55,4
+2026-03-28,P501,Herbal Shampoo 650ml,Personal Care,20,380.00,7600.00,22,6
+2026-03-29,P101,Basmati Rice 5kg,Grocery,48,350.00,16800.00,45,5
+2026-03-29,P102,Sunflower Oil 1L,Grocery,34,150.00,5100.00,85,4
+2026-03-29,P103,Toor Dal 1kg,Grocery,31,165.00,5115.00,260,5
+2026-03-29,P104,Whole Wheat Atta 10kg,Grocery,37,420.00,15540.00,30,6
+2026-03-29,P201,Amul Butter 500g,Dairy & Bakery,33,275.00,9075.00,110,2
+2026-03-29,P202,Fresh Milk 1L,Dairy & Bakery,81,64.00,5184.00,25,1
+2026-03-29,P301,Masala Noodles Pack,Snacks & Beverages,54,84.00,4536.00,390,3
+2026-03-29,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-03-29,P303,Green Tea 100 Bags,Snacks & Beverages,12,240.00,2880.00,20,7
+2026-03-29,P401,Detergent Powder 4kg,Household,23,490.00,11270.00,180,5
+2026-03-29,P402,Dishwash Liquid 750ml,Household,28,155.00,4340.00,55,4
+2026-03-29,P501,Herbal Shampoo 650ml,Personal Care,22,380.00,8360.00,22,6
+2026-03-30,P101,Basmati Rice 5kg,Grocery,32,350.00,11200.00,45,5
+2026-03-30,P102,Sunflower Oil 1L,Grocery,28,150.00,4200.00,85,4
+2026-03-30,P103,Toor Dal 1kg,Grocery,20,165.00,3300.00,260,5
+2026-03-30,P104,Whole Wheat Atta 10kg,Grocery,23,420.00,9660.00,30,6
+2026-03-30,P201,Amul Butter 500g,Dairy & Bakery,25,275.00,6875.00,110,2
+2026-03-30,P202,Fresh Milk 1L,Dairy & Bakery,59,64.00,3776.00,25,1
+2026-03-30,P301,Masala Noodles Pack,Snacks & Beverages,43,84.00,3612.00,390,3
+2026-03-30,P302,Instant Coffee 200g,Snacks & Beverages,14,320.00,4480.00,95,4
+2026-03-30,P303,Green Tea 100 Bags,Snacks & Beverages,12,240.00,2880.00,20,7
+2026-03-30,P401,Detergent Powder 4kg,Household,17,490.00,8330.00,180,5
+2026-03-30,P402,Dishwash Liquid 750ml,Household,18,155.00,2790.00,55,4
+2026-03-30,P501,Herbal Shampoo 650ml,Personal Care,15,380.00,5700.00,22,6
+2026-03-31,P101,Basmati Rice 5kg,Grocery,31,350.00,10850.00,45,5
+2026-03-31,P102,Sunflower Oil 1L,Grocery,35,150.00,5250.00,85,4
+2026-03-31,P103,Toor Dal 1kg,Grocery,19,165.00,3135.00,260,5
+2026-03-31,P104,Whole Wheat Atta 10kg,Grocery,26,420.00,10920.00,30,6
+2026-03-31,P201,Amul Butter 500g,Dairy & Bakery,24,275.00,6600.00,110,2
+2026-03-31,P202,Fresh Milk 1L,Dairy & Bakery,60,64.00,3840.00,25,1
+2026-03-31,P301,Masala Noodles Pack,Snacks & Beverages,37,84.00,3108.00,390,3
+2026-03-31,P302,Instant Coffee 200g,Snacks & Beverages,10,320.00,3200.00,95,4
+2026-03-31,P303,Green Tea 100 Bags,Snacks & Beverages,9,240.00,2160.00,20,7
+2026-03-31,P401,Detergent Powder 4kg,Household,15,490.00,7350.00,180,5
+2026-03-31,P402,Dishwash Liquid 750ml,Household,20,155.00,3100.00,55,4
+2026-03-31,P501,Herbal Shampoo 650ml,Personal Care,16,380.00,6080.00,22,6

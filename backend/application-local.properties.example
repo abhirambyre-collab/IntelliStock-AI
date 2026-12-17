@@ -1,0 +1,5 @@
+# Copy this file to "application-local.properties" inside backend/ (gitignored)
+# if you want to run Spring Boot directly from your IDE without setting shell env vars.
+# Replace the empty values with your actual local MySQL credentials.
+DB_USERNAME=
+DB_PASSWORD=

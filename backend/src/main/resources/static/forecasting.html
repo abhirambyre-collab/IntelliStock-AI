@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demand Forecasting | IntelliStock AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body data-page="forecasting" data-title="Demand Forecasting (ML)">
+<div id="pageContent">
+    <!-- Controls Bar -->
+    <div class="saas-card p-3 mb-4">
+        <div class="row g-3 align-items-end">
+            <div class="col-12 col-md-4">
+                <label for="forecastProductSelect" class="form-label small fw-semibold">Filter by Product</label>
+                <select id="forecastProductSelect" class="form-select form-select-sm">
+                    <option value="">All Products (Aggregated)</option>
+                </select>
+            </div>
+            <div class="col-12 col-md-3">
+                <label class="form-label small fw-semibold d-block">Forecast Horizon</label>
+                <div class="btn-group btn-group-sm" role="group">
+                    <button type="button" class="btn btn-outline-primary active" data-horizon="7">7 Days</button>
+                    <button type="button" class="btn btn-outline-primary" data-horizon="30">30 Days</button>
+                </div>
+            </div>
+            <div class="col-12 col-md-5 text-md-end d-flex flex-wrap justify-content-md-end align-items-center gap-2">
+                <span class="badge badge-soft-info">Chronological Split • MAE / RMSE</span>
+                <button id="runForecastBtn" type="button" class="btn btn-primary btn-sm" disabled>
+                    <i class="bi bi-cpu me-1"></i> Run ML Forecast
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Model Evaluation Strip -->
+    <div id="forecastMetricsAlert" class="alert alert-light border small d-none mb-4"></div>
+
+    <!-- Chart Card -->
+    <div class="saas-card mb-4">
+        <div class="saas-card-header flex-wrap">
+            <div>
+                <h2 class="saas-card-title">Historical Sales vs Predicted Demand</h2>
+            </div>
+            <div class="btn-group btn-group-sm" role="group" aria-label="Historical window">
+                <button type="button" class="btn btn-outline-secondary" data-window="30">Last 30d</button>
+                <button type="button" class="btn btn-outline-secondary active" data-window="90">Last 90d</button>
+                <button type="button" class="btn btn-outline-secondary" data-window="0">All History</button>
+            </div>
+        </div>
+        <div class="saas-card-body bg-white">
+            <div id="forecastChartEmpty" class="empty-state">
+                <i class="bi bi-graph-up-arrow"></i>
+                <div class="empty-state-title">No ML Forecasts Generated Yet</div>
+                <div class="empty-state-desc">
+                    Upload a dataset and run analysis to view Scikit-learn Random Forest and Moving-Average forecasts with MAE and RMSE scores.
+                </div>
+                <a href="upload.html" class="btn btn-sm btn-primary">Go to Upload</a>
+            </div>
+            <div id="forecastChartWrap" class="chart-container d-none" style="height: 360px;">
+                <canvas id="forecastChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product-wise Forecasts Table -->
+    <div class="saas-card">
+        <div class="saas-card-header">
+            <h2 class="saas-card-title">Product-Wise Demand Forecast</h2>
+            <span id="forecastTableCountBadge" class="badge badge-soft-info d-none">0 products</span>
+        </div>
+        <div class="saas-card-body">
+            <div id="forecastTableEmpty" class="empty-state">
+                <i class="bi bi-table"></i>
+                <div class="empty-state-title">No Forecast Rows Yet</div>
+                <div class="empty-state-desc">7-day and 30-day predictions, model used, MAE, and RMSE will appear here.</div>
+            </div>
+            <div id="forecastTableWrap" class="table-responsive d-none">
+                <table class="table table-hover table-sm mb-0">
+                    <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th class="text-end">Horizon</th>
+                        <th class="text-end">Predicted Total</th>
+                        <th class="text-end">Daily Avg</th>
+                        <th>Model Used</th>
+                        <th class="text-end">MAE</th>
+                        <th class="text-end">RMSE</th>
+                        <th>Reliability Note</th>
+                    </tr>
+                    </thead>
+                    <tbody id="forecastTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/forecasting.js"></script>
+</body>
+</html>

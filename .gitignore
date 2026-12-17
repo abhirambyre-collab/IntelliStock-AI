@@ -1,0 +1,39 @@
+# Compiled class files and Maven build output
+target/
+backend/target/
+*.class
+*.jar
+*.war
+
+# Maven wrapper / logs
+*.log
+
+# Python virtual environments and cache
+venv/
+.venv/
+ml-service/venv/
+ml-service/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.joblib
+*.pkl
+
+# IDE and OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local environment overrides
+.env
+*.local.properties
+application-local.properties
+backend/application-local.properties
+backend/src/main/resources/application-local.properties
+
+# Uploaded user datasets
+uploads/
+backend/uploads/
+
