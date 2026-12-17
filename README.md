@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IntelliStock AI
 
 IntelliStock AI is a dataset-driven inventory management and demand forecasting application. It combines sales analytics, demand forecasts, restocking recommendations, anomaly detection, and CSV/Excel reporting.
@@ -59,3 +60,7 @@ Uploads need a sale date, product identifier, product name, quantity sold, and u
 The project includes dataset upload and processing, sales analytics, demand forecasting, restocking recommendations, anomaly detection, analysis summaries, and CSV/Excel exports. Phase 13 adds regression coverage and operational documentation. Test results and environment limits are recorded in [testing.md](docs/testing.md).
 
 > The included sample dataset is synthetic and intended for demonstration and testing.
+=======
+# IntelliStock-AI
+IntelliStock AI is an AI-powered inventory management system that analyzes retail sales data, predicts future product demand, identifies low and critical stock levels, and provides intelligent restocking recommendations to reduce stockouts and overstocking.
+>>>>>>> c636c4b5c54c387d5f34113730e170a5523b4cc9
